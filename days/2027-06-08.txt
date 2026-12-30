@@ -1,7 +1,7 @@
 יום שלישי 8.6.2027
 
 12:30 | בסדר. עם נקודה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-08-1230-emoji-boss.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-08-1230-emoji-boss.mp4
 טקסט לפוסט:
 מה יותר מלחיץ: "בסדר." עם נקודה, או "בסדר גמור!" עם חיוך של 40 שיניים? ענו בתגובות 😬
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | דופקים על אבטיח
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-08-2000-watermelon-knock.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-08-2000-watermelon-knock.mp4
 טקסט לפוסט:
 הקשבתם לאבטיח, דפקתם, הנהנתם בראש כאילו הבנתם. תייגו את מי שתמיד "יודע לבחור" 🍉
 

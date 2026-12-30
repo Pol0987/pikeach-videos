@@ -1,7 +1,7 @@
 יום רביעי 15.9.2027
 
 12:30 | כולם מלכים פה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-15-1230-fruit-crowns.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-15-1230-fruit-crowns.mp4
 טקסט לפוסט:
 גם מי שהגיע בלי כתר, מתברר שרק צריך לקלף אותו 👑 איזה פרי אתם במשמרת חג?
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | תקליט שרוט
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-15-2000-needle-in-a-groove.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-15-2000-needle-in-a-groove.mp4
 טקסט לפוסט:
 "הבא בתור", חותמת, חיוך, וחוזר חלילה עד סוף היום. כמה פעמים אמרתם היום את אותו המשפט? כתבו לנו איזה משפט 📮
 

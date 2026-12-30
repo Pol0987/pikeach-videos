@@ -1,7 +1,7 @@
 יום שני 4.10.2027
 
 12:30 | מתכון ליום חופש
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-04-1230-day-off-recipe.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-04-1230-day-off-recipe.mp4
 טקסט לפוסט:
 מה המרכיב הסודי ביום החופש שלכם? אצלנו זה טלפון במקפיא 🧊
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | השביל התחיל ללכת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-04-2000-trail-tortoise.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-04-2000-trail-tortoise.mp4
 טקסט לפוסט:
 תייגו את מי שמוביל אתכם בטיול בביטחון מלא, גם כשאתם עוברים ליד אותו עץ בפעם השנייה 🐢
 

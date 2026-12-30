@@ -1,7 +1,7 @@
 יום שישי 26.2.2027
 
 10:00 | הכול בחצי מחיר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-26-1000-sale-stampede.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-26-1000-sale-stampede.mp4
 טקסט לפוסט:
 הקיר היה בתצוגה. גם הוא נמכר. תייגו מישהו שעבד במבצע ויצא ממנו בשלום 🦬
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | חיסכון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-26-1530-umbrella-inside.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-26-1530-umbrella-inside.mp4
 טקסט לפוסט:
 ומה הדבר הראשון שאתם קונים כשהמשכורת נכנסת? 🐷
 

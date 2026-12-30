@@ -1,7 +1,7 @@
 יום שישי 23.4.2027
 
 10:00 | הצחוק של 16:30
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-23-1000-ninth-hour-giggles.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-23-1000-ninth-hour-giggles.mp4
 טקסט לפוסט:
 בשעה התשיעית כל דבר מצחיק. תייגו את מי שאסור לשבת לידם אחרי 16:30, ומה היה המהדק שלכם? 😂
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | לחמנייה בחופשה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-23-1530-bread-line.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-23-1530-bread-line.mp4
 טקסט לפוסט:
 יש אנשים שמשתזפים, ויש אנשים שמחכים לריבה. תייגו את מי שחוזר מהים באותו צבע 🥐
 

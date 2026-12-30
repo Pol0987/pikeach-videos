@@ -1,7 +1,7 @@
 יום שישי 26.11.2027
 
 10:00 | זברה במשרה חלקית
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-26-1000-zebra-stands-in.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-26-1000-zebra-stands-in.mp4
 טקסט לפוסט:
 קמה, התפהקה, ולקחה את כולם הביתה. עם מי אתם הכי אוהבים להחליף משמרות? 🦓
 
@@ -12,7 +12,7 @@
 ----------
 
 13:30 | העיר לובשת ערפל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-26-1330-city-sweater.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-26-1330-city-sweater.mp4
 טקסט לפוסט:
 בוקר של ערפל, והחולצה כבר הפוכה. מי עוד הגיע ככה למשמרת והבין רק בצהריים? 🧶
 

@@ -1,7 +1,7 @@
 יום שישי 29.1.2027
 
 10:00 | סבתא באה לעבודה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-29-1000-grandma-shift.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-29-1000-grandma-shift.mp4
 טקסט לפוסט:
 כתבתם לסבתא "עוד מעט"? יש לכם בערך שלוש דקות עד שהיא בדלת. תייגו את מי שלא אוכל במשמרת 🍲
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | קפה לדוב
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-29-1530-bear-coffee.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-29-1530-bear-coffee.mp4
 טקסט לפוסט:
 איך כתבו לכם את השם על הכוס? השיבוש הכי מוצלח בתגובות ☕
 

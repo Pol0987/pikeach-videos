@@ -1,7 +1,7 @@
 יום שישי 22.10.2027
 
 10:00 | נפל האסימון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-22-1000-token-falls.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-22-1000-token-falls.mp4
 טקסט לפוסט:
 תייגו את מי שצוחק מהבדיחה של הבוקר רק בחצות, ומעיר את כל הבניין 😂
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | האות שתמיד בסוף
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-22-1530-last-letter.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-22-1530-last-letter.mp4
 טקסט לפוסט:
 ומי אצלכם אף פעם לא מספיק לקחת עוגה? תייגו, שלפחות תהיה לו תמונה ☂️
 

@@ -1,7 +1,7 @@
 יום רביעי 27.10.2027
 
 12:30 | הקללה של הסמרטוט
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-27-1230-wash-and-rain.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-27-1230-wash-and-rain.mp4
 טקסט לפוסט:
 יש אנשים שמחכים לתחזית, ויש אנשים שפשוט שוטפים את האוטו ☔ מי אצלכם אחראי על הגשם?
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | עם דף ביד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-27-2000-walk-with-paper.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-27-2000-walk-with-paper.mp4
 טקסט לפוסט:
 בדקנו: מי שהולכים מהר עם דף ביד יכולים להגיע רחוק מאוד 🚀 תייגו את האלופים בהליכה עסוקה אצלכם במשמרת.
 

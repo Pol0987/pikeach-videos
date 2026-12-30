@@ -1,7 +1,7 @@
 יום רביעי 3.2.2027
 
 12:30 | כפתור הנודניק
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-03-1230-snooze-button.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-03-1230-snooze-button.mp4
 טקסט לפוסט:
 שמונה פעמים "עוד חמש דקות", והוא עדיין עומד. תייגו את מי שמעמיד שבעה שעונים מעוררים ולא קם באף אחד ⏰
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | יש משהו במרק
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-03-2000-soup-shark.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-03-2000-soup-shark.mp4
 טקסט לפוסט:
 המטבח מוסר שהכול בסדר, זה רק הוא שבא לטבול. מלצרים, מה הדבר הכי מוזר שלקוח מצא אצלכם בצלחת? 🥣
 

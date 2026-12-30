@@ -1,7 +1,7 @@
 יום ראשון 4.4.2027
 
 12:30 | רק תרגיל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-04-1230-alarm-test.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-04-1230-alarm-test.mp4
 טקסט לפוסט:
 אמרו להשאיר הכול בפנים. מה אתם הייתם לוקחים איתכם מהעבודה החוצה לשמש? ☀️
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | הגיע התלוש
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-04-2000-payslip-envelope-door.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-04-2000-payslip-envelope-door.mp4
 טקסט לפוסט:
 כמה זמן ההודעה על התלוש מחכה אצלכם עד שפותחים אותה? דקה, שבוע, או שהיא כבר מכינה לעצמה תה? ☕
 

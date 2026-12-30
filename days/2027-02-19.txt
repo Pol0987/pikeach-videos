@@ -1,7 +1,7 @@
 יום שישי 19.2.2027
 
 10:00 | טעימה אחת לאדם
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-19-1000-free-sample.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-19-1000-free-sample.mp4
 טקסט לפוסט:
 איזו תחפושת הייתם לובשים בשביל עוד קוביית גבינה? תייגו מישהו שהיה חוזר בתור עציץ 🧀
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | לא עוברים מתחת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-19-1530-ladder-superstition.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-19-1530-ladder-superstition.mp4
 טקסט לפוסט:
 ואתם, עוברים מתחת לסולם או עוקפים? החתולה רוצה לדעת 🐈‍⬛
 

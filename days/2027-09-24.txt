@@ -1,7 +1,7 @@
 יום שישי 24.9.2027
 
 10:00 | אהבה בפתקים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-24-1000-sticky-note-romance.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-24-1000-sticky-note-romance.mp4
 טקסט לפוסט:
 הוא בבוקר, היא בלילה, והמקרר באמצע. מה הפתק הכי יפה שהשאירו לכם במטבח? תכתבו אותו כאן 💛
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | המשבצת האחרונה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-24-1530-last-panel-first.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-24-1530-last-panel-first.mp4
 טקסט לפוסט:
 מי עוד היה מדלג ישר מהבוקר לאמבטיה? ספרו לנו איזו משבצת הייתם מוחקים מהיום שלכם 🛁
 

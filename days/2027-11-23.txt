@@ -1,7 +1,7 @@
 יום שלישי 23.11.2027
 
 12:30 | הקפה לא זז
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-23-1230-coffee-stays-level.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-23-1230-coffee-stays-level.mp4
 טקסט לפוסט:
 אוטובוס, מדרגות, כלב אחד ובלימת חירום. מי אצלכם מביא קפה לכולם ושוכח דבר אחד קטן? תייגו ☕
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | אחוזים על גלגלים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-23-2000-riding-the-percent.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-23-2000-riding-the-percent.mp4
 טקסט לפוסט:
 השלט היה גדול, הקניון היה ריק, והגלגלים היו שם מההתחלה. תייגו מישהו שהיה עושה בדיוק אותו דבר אחרי הסגירה 🛴
 

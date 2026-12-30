@@ -1,7 +1,7 @@
 יום ראשון 28.3.2027
 
 12:30 | כתב יד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-28-1230-pharmacy-handwriting.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-28-1230-pharmacy-handwriting.mp4
 טקסט לפוסט:
 תייגו את מי שגם הפתקים שלו דורשים פענוח 📝
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | השעון במיקרוגל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-28-2000-microwave-clock.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-28-2000-microwave-clock.mp4
 טקסט לפוסט:
 כמה זמן לוקח אצלכם עד שמישהו מכוון את השעון במיקרוגל? שבוע? חצי שנה? ⏰
 

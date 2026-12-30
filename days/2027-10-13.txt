@@ -1,7 +1,7 @@
 יום רביעי 13.10.2027
 
 12:30 | כפתור בנפילה חופשית
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-13-1230-falling-button.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-13-1230-falling-button.mp4
 טקסט לפוסט:
 כל החולצות של העבודה בנויות אותו דבר: תשעה כפתורים, ואחד שמתכנן בריחה. כמה כפתורים נשארו בחולצה שלכם? 😅
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | ממריאים עם ענפים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-13-2000-scooter-with-leaves.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-13-2000-scooter-with-leaves.mp4
 טקסט לפוסט:
 אנחנו לא אומרים שככה בונים סוכה, אבל תראו כמה זמן זה חסך. מי אצלכם סוחב סכך על הקטנוע? 🛵
 

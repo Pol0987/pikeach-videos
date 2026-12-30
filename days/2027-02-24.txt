@@ -1,7 +1,7 @@
 יום רביעי 24.2.2027
 
 12:30 | המדפסת מריחה פחד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-24-1230-printer-knows.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-24-1230-printer-knows.mp4
 טקסט לפוסט:
 בכל משרד יש מדפסת אחת שיודעת בדיוק מתי אתם ממהרים. תייגו את מי שתמיד נתקעים מולה 🖨️
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | קצת מלח
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-24-2000-chef-kiss.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-24-2000-chef-kiss.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד אומר "חסר משהו" ולא יודע להגיד מה 🧂
 

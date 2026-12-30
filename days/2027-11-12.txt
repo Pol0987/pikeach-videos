@@ -1,7 +1,7 @@
 יום שישי 12.11.2027
 
 10:00 | קונוסים בשורה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-12-1000-cones-follow-me.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-12-1000-cones-follow-me.mp4
 טקסט לפוסט:
 שלושים קונוסים יצאו לכביש, ושלושים קונוסים חזרו איתו הביתה. איך הייתם קוראים לקטן? 🧡
 
@@ -12,7 +12,7 @@
 ----------
 
 13:30 | הריקוד של המחוגה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-12-1330-compass-on-ice.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-12-1330-compass-on-ice.mp4
 טקסט לפוסט:
 הסרגל התאמן לזה כל החורף, אבל רק בקו ישר. תייגו את מי שמדייק עד המילימטר גם על קרח ⛸️
 

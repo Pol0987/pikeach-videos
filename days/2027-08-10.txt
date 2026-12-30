@@ -1,7 +1,7 @@
 יום שלישי 10.8.2027
 
 12:30 | המעבורת הכי קצרה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-10-1230-ferry-wide-as-the-river.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-10-1230-ferry-wide-as-the-river.mp4
 טקסט לפוסט:
 הלוך: ארבע שניות. חזור: כולל עץ, כבשה ולילה שלם. מה הדבר הכי קטן שהפך לכם פעם למשמרת הכי ארוכה? ⛴️
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | האגודל של מישהו
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-10-2000-thumb-scrolls-the-shop.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-10-2000-thumb-scrolls-the-shop.mp4
 טקסט לפוסט:
 רגע לפני שהאגודל שלכם ממשיך הלאה: אם הייתם נתקעים בין שני סרטונים, לאיזה הייתם קופצים, לעבודה או לים? 🦀
 

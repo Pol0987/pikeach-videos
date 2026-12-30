@@ -1,7 +1,7 @@
 יום שלישי 29.6.2027
 
 12:30 | חלון לים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-29-1230-window-to-the-sea.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-29-1230-window-to-the-sea.mp4
 טקסט לפוסט:
 חמישה סדינים, מגב אחד ומלצר על חבל. תייגו את מי שהיה מחזיק איתכם את הגל 🌊
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | המתכון הסודי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-29-2000-secret-recipe.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-29-2000-secret-recipe.mp4
 טקסט לפוסט:
 גם אצלכם בבית מודדים "עד שזה נראה טוב"? כתבו לנו איזה מתכון אף אחד לא מצליח לשחזר 🍳
 

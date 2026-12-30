@@ -1,7 +1,7 @@
 יום ראשון 22.8.2027
 
 12:30 | שביל של קרח
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-22-1230-ice-machine-goes-home.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-22-1230-ice-machine-goes-home.mp4
 טקסט לפוסט:
 יום חם? אצלנו כל הרחוב הגיע הביתה בהחלקה. למי מתייגים מקום על הספה? 🧊
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | העייפות על הגב
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-22-2000-sloth-on-my-back.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-22-2000-sloth-on-my-back.mp4
 טקסט לפוסט:
 כל היום היא תלויה עליכם, ובדיוק כשנכנסתם למיטה היא זאת שנרדמת 🦥 תייגו מישהו שעיניו פקוחות עכשיו.
 

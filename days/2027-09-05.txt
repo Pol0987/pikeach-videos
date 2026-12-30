@@ -1,7 +1,7 @@
 יום ראשון 5.9.2027
 
 12:30 | סימן קריאה בספרייה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-05-1230-shouting-mark.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-05-1230-shouting-mark.mp4
 טקסט לפוסט:
 כל החדר שתק וחיכה, ורק מי שהתכופף קצת הבין שמותר לשאול. איזו שאלה על התלוש אתם מחזיקים בבטן כבר חודשים? 📚
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מי פתח את המכסה?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-05-2000-inside-the-lunchbox.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-05-2000-inside-the-lunchbox.mp4
 טקסט לפוסט:
 כל סנדוויץ׳ של בית ספר מוצא בסוף את האדם הנכון, בדרך כלל ליד המקרר ובחושך. מה הדבר הכי מוזר שחזר אליכם הביתה בקופסת האוכל? 🥪
 

@@ -1,7 +1,7 @@
 יום שני 31.5.2027
 
 12:30 | עבודות בבניין
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-31-1230-ear-plugs.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-31-1230-ear-plugs.mp4
 טקסט לפוסט:
 המקדחה נגמרה, הרעידות נשארו. מה הרעש הכי חזק שעבדתם לידו?
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | העציץ מסיים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-31-2000-desk-plant-manager.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-31-2000-desk-plant-manager.mp4
 טקסט לפוסט:
 כולם חשבו שהוא נוטה לשמש. הוא נטה ליציאה. תייגו את מי שכבר עם התיק על הכתף בחמש דקות לחמש 🌿
 

@@ -1,7 +1,7 @@
 יום חמישי 15.7.2027
 
 12:30 | רצפה בתנועה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-15-1230-sliding-floor.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-15-1230-sliding-floor.mp4
 טקסט לפוסט:
 יש מי שמסיים רצפה, ויש מי שישן עליה והופך לחלק מהציור. תייגו את החבר מהצוות שנרדם בכל מקום 🙃
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | אדום וכחול
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-15-2000-slush-love-story.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-15-2000-slush-love-story.mp4
 טקסט לפוסט:
 חודשיים הם הסתובבו זה ליד זה, עד שמישהו ביקש חצי חצי. איזה צבע אתם מזמינים, ובאמת לא מערבבים? 💜
 

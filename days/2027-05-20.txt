@@ -1,7 +1,7 @@
 יום חמישי 20.5.2027
 
 12:30 | זה באחריות?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-20-1230-warranty-scroll.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-20-1230-warranty-scroll.mp4
 טקסט לפוסט:
 מה התנאי הכי מוזר שראיתם באותיות הקטנות? 🔎
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | כולם להסתכל לפה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-20-2000-wedding-photographer.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-20-2000-wedding-photographer.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד עוצם עיניים בתמונה המשפחתית. יש אחד כזה בכל משפחה 📸
 

@@ -1,7 +1,7 @@
 יום ראשון 5.12.2027
 
 12:30 | קורעים לפי הקו
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-05-1230-perforated-line.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-05-1230-perforated-line.mp4
 טקסט לפוסט:
 כתוב "לתלוש כאן", ואיכשהו זה תמיד נגמר בשכונה אחרת. זה 3 או 8? תכתבו לנו מה אתם רואים 👀
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מאיפה תצא הריבה?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-05-2000-jam-keepers.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-05-2000-jam-keepers.mp4
 טקסט לפוסט:
 שמאל, ימין או ישר על החולצה הלבנה? כתבו לנו לאיזה צד יצאה הריבה האחרונה שלכם 🍩
 

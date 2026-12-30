@@ -1,7 +1,7 @@
 יום רביעי 23.6.2027
 
 12:30 | משמרת ראשונה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-23-1230-first-shift-parent.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-23-1230-first-shift-parent.mp4
 טקסט לפוסט:
 במשפחה שלנו שלחו אנשים לחלל עם פחות התרגשות. מה ההודעה הראשונה שקיבלתם מהבית במשמרת הראשונה? 🚀
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | קמח וגשם
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-23-2000-flour-and-rain.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-23-2000-flour-and-rain.mp4
 טקסט לפוסט:
 אופים, נגרים, צבעים: מה תמיד חוזר אתכם הביתה מהעבודה, גם אחרי מקלחת? 🥐
 

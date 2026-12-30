@@ -1,7 +1,7 @@
 יום ראשון 6.6.2027
 
 12:30 | מאוורר אחד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-06-1230-fan-one.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-06-1230-fan-one.mp4
 טקסט לפוסט:
 מי אצלכם במשמרת תמיד עומד הכי קרוב למאוורר? תייגו 🌀
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | העובד החדש קצת מוזר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-06-2000-chicken-names.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-06-2000-chicken-names.mp4
 טקסט לפוסט:
 בינתיים הוא מגיע בזמן ולא מדבר בטלפון. איך הייתם קוראים לתרנגולת הראשונה שלכם? 🐔
 

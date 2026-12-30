@@ -1,7 +1,7 @@
 יום שבת 27.2.2027
 
 18:30 | לסובב! לסובב!
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-27-1830-fridge-carry.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-27-1830-fridge-carry.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד צועק "קצת אליי" ואף פעם לא ברור לאן 😅
 
@@ -12,7 +12,7 @@
 ----------
 
 21:00 | לא לזוז
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-27-2100-tailor-pin.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-27-2100-tailor-pin.mp4
 טקסט לפוסט:
 הזבוב היחיד בחנות שבאמת הבין מה זו הפסקה 🪰 את מי הייתם משאירים ככה עם סיכות?
 

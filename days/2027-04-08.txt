@@ -1,7 +1,7 @@
 יום חמישי 8.4.2027
 
 12:30 | מנופפים לי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-08-1230-waving-back.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-08-1230-waving-back.mp4
 טקסט לפוסט:
 כל השכונה הייתה מקסימה. סולם לא היה לאף אחד.
 תייגו את מי שתמיד אומרים "אני לוקח רק לרגע" 🪜
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | שעה של שקט
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-08-2000-massage-snore.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-08-2000-massage-snore.mp4
 טקסט לפוסט:
 השלט ביקש שקט. אף אחד לא סיפר על זה לנחירה.
 תייגו את מי שתמיד אומרים "אני לא נוחר" 😴

@@ -1,7 +1,7 @@
 יום שישי 16.4.2027
 
 10:00 | ההודעה בכריזה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-16-1000-price-check-parrot.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-16-1000-price-check-parrot.mp4
 טקסט לפוסט:
 מה הייתם אומרים בכריזה אם כולם היו חייבים להקשיב? כתבו לנו 🎤
 
@@ -13,7 +13,7 @@
 ----------
 
 15:30 | פגישה קצרה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-16-1530-meeting-that-email.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-16-1530-meeting-that-email.mp4
 טקסט לפוסט:
 "חמש דקות וסיימנו." כמה זמן נמשכה הפגישה הקצרה הכי ארוכה שלכם? 🗿
 

@@ -1,7 +1,7 @@
 יום שלישי 30.3.2027
 
 12:30 | 27 שכבות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-30-1230-croissant-layers.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-30-1230-croissant-layers.mp4
 טקסט לפוסט:
 קיפול אחד יותר מדי, והגענו לדינוזאור 🥐 תייגו מישהו שתמיד אומר "רק עוד קיפול".
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מי אכל לי?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-30-2000-lunch-thief.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-30-2000-lunch-thief.mp4
 טקסט לפוסט:
 אף אחד לא אכל. הוא פשוט מצא אהבה במדף 2 🥗 תייגו את מי שחושדים בו אצלכם במשרד.
 

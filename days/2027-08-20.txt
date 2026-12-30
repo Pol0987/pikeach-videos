@@ -1,7 +1,7 @@
 יום שישי 20.8.2027
 
 10:00 | הצל של העמוד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-20-1000-people-sundial.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-20-1000-people-sundial.mp4
 טקסט לפוסט:
 אחד עשר אנשים, עמוד אחד, ואפס שעונים. תייגו את מי שתמיד תופס את הצל לפניכם ☀️
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | אני כבר בדרך
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-20-1530-bed-on-my-way.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-20-1530-bed-on-my-way.mp4
 טקסט לפוסט:
 המיטה הזאת לא מוכנה להיות שותפה לשקר, אז היא פשוט יצאה לכביש. תייגו את מי שכבר בדרך, מתחת לשמיכה 🛏️
 

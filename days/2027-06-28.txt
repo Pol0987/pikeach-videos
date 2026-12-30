@@ -1,7 +1,7 @@
 יום שני 28.6.2027
 
 12:30 | חדר בריחה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-28-1230-escape-room.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-28-1230-escape-room.mp4
 טקסט לפוסט:
 היחיד שבאמת מנסה לצאת מהחדר הוא מי שעובד בו. את מי הייתם לוקחים איתכם לחדר בריחה, ואת מי ממש לא? 🗝️
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | נשימה עמוקה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-28-2000-yoga-phone.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-28-2000-yoga-phone.mp4
 טקסט לפוסט:
 תייגו את מי ששם את הטלפון על רטט ובטוח שאף אחד לא שומע 🐦‍⬛
 

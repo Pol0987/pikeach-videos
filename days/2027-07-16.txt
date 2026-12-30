@@ -1,7 +1,7 @@
 יום שישי 16.7.2027
 
 10:00 | ארבעים שניות לבד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-16-1000-forty-seconds-alone.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-16-1000-forty-seconds-alone.mp4
 טקסט לפוסט:
 אצלנו חוזרים אחרי משמרת וזוכים בקבלת פנים של מי שחזר ממסע סביב העולם. איך קוראים למי שמחכה לכם מאחורי הדלת? 🐾
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | הולכת על חוט
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-16-1530-wire-walker-goes-home.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-16-1530-wire-walker-goes-home.mp4
 טקסט לפוסט:
 אמיצים בעבודה, ובבית מפחדים מהמיטה. מה הדבר הכי קטן שמלחיץ אתכם אחרי משמרת שלמה של אומץ? 🎪
 

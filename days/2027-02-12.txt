@@ -1,7 +1,7 @@
 יום שישי 12.2.2027
 
 10:00 | חוט על האצבע
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-12-1000-string-on-a-finger.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-12-1000-string-on-a-finger.mp4
 טקסט לפוסט:
 מה הדבר שאתם תמיד שוכחים, גם כשכתבתם אותו על היד? 🧶
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | המכונה תקועה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-12-1530-vending-stuck.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-12-1530-vending-stuck.mp4
 טקסט לפוסט:
 ומה אצלכם בחדר הצוות: דוחפים, מבקשים יפה או מוותרים? תייגו את מי שיודע איפה בדיוק לתת את המכה 🥨
 

@@ -1,7 +1,7 @@
 יום רביעי 17.2.2027
 
 12:30 | החתול של הסניף
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-17-1230-cat-courier.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-17-1230-cat-courier.mp4
 טקסט לפוסט:
 אצלנו בסניף יש חתול אחד שמחליט מי יוצא למשלוח. תייגו את מי שכבר איבד לו את הכיסא 🐈
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | יש גשם בחוץ?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-17-2000-broken-umbrella.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-17-2000-broken-umbrella.mp4
 טקסט לפוסט:
 חנות בלי חלונות, ארבעה לקוחות, ארבע עונות שונות. תייגו מישהו שעובד בקניון ומגלה את מזג האוויר רק בסוף המשמרת ☔
 

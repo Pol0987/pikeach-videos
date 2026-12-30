@@ -1,7 +1,7 @@
 יום ראשון 18.4.2027
 
 12:30 | עמוד אחד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-18-1230-forty-hands.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-18-1230-forty-hands.mp4
 טקסט לפוסט:
 ומה אתם עושים כשאין עמוד פנוי? מחזיקים בתיק של מישהו? 🚌
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | לא רואים את המדף
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-18-2000-covered-shelves.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-18-2000-covered-shelves.mp4
 טקסט לפוסט:
 תייגו את מי שכיסו השנה הכי הרבה מדפים, אם אתם עוד מוצאים אותם מתחת לנייר 🧻
 

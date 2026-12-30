@@ -1,7 +1,7 @@
 יום רביעי 26.5.2027
 
 12:30 | המדים היחידים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-26-1230-uniform-laundry.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-26-1230-uniform-laundry.mp4
 טקסט לפוסט:
 כמה סטים של מדים יש לכם, וכמה מהם באמת במידה שלכם? 👕
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | זמן האכלה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-26-2000-zoo-keeper-swap.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-26-2000-zoo-keeper-swap.mp4
 טקסט לפוסט:
 מי הלקוח הכי קשה: האריה הטבעוני, הפינגווין המבקר או התנין עם הטלפון? 🐊
 

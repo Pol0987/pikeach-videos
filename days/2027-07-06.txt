@@ -1,7 +1,7 @@
 יום שלישי 6.7.2027
 
 12:30 | סרט המידה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-06-1230-ruler-of-day.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-06-1230-ruler-of-day.mp4
 טקסט לפוסט:
 כמה סנטימטרים של שינה יש במעיל שלכם היום? 🧵
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | כולם פה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-06-2000-series-reunion.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-06-2000-series-reunion.mp4
 טקסט לפוסט:
 מי הדמות שהכי דומה לכם בסוף משמרת? הפיל, התרנגול או הזית האחרון? 💛
 

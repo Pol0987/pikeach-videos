@@ -1,7 +1,7 @@
 יום רביעי 2.6.2027
 
 12:30 | בין 38 ל־39
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-02-1230-size-between.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-02-1230-size-between.mp4
 טקסט לפוסט:
 מי ביקש אצלכם "אותו דבר, רק טיפה יותר גדול"? ספרו בתגובות 👟
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | רק מה שחשוב
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-02-2000-the-highlighter.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-02-2000-the-highlighter.mp4
 טקסט לפוסט:
 כמה צבעים של מרקר נגמרו לכם בתקופת המבחנים? 🖍️
 

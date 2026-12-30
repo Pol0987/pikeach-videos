@@ -1,7 +1,7 @@
 יום שלישי 5.10.2027
 
 12:30 | 13 מחפש עבודה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-05-1230-thirteen-needs-a-job.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-05-1230-thirteen-needs-a-job.mp4
 טקסט לפוסט:
 לא נכנסים למשבצת? אולי זה פשוט השעון הלא נכון. מי אצלכם תמיד מתחיל בצהריים?
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הכפתור האחרון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-05-2000-the-last-button.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-05-2000-the-last-button.mp4
 טקסט לפוסט:
 דקת דומייה לכל הכפתורים שהחזיקו אותנו מהסלט הראשון ועד הקינוח השלישי. מי כבר עבר לגומי? 🫡
 

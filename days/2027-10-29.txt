@@ -1,7 +1,7 @@
 יום שישי 29.10.2027
 
 10:00 | הגשם הראשון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-29-1000-cars-hate-water.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-29-1000-cars-hate-water.mp4
 טקסט לפוסט:
 טיפה אחת, והכביש שוכח איך נוסעים. באיזה כביש אתם תקועים עכשיו? 🦆
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | אימון לסוף משמרת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-29-1530-workout-for-one-eyelid.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-29-1530-workout-for-one-eyelid.mp4
 טקסט לפוסט:
 סט אחד של עפעף, סט אחד של אצבע, ועל השלט כבר מוותרים. כמה חזרות עשיתם היום בדרך לספה? 🛋️
 

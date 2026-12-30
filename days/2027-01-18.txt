@@ -1,7 +1,7 @@
 יום שני 18.1.2027
 
 12:30 | זהיר, שביר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-18-1230-fragile.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-18-1230-fragile.mp4
 טקסט לפוסט:
 תייגו את מי שסוחב כל קופסה כאילו יש בה פצצה, ואז נשען על המדף 📦
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | גמר הביי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-18-2000-bye-tennis.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-18-2000-bye-tennis.mp4
 טקסט לפוסט:
 תייגו את מי שאומר "יאללה ביי" ואז מדבר עוד עשר דקות 🎾
 

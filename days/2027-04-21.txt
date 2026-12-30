@@ -1,7 +1,7 @@
 יום רביעי 21.4.2027
 
 12:30 | הזית האחרון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-21-1230-the-last-olive.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-21-1230-the-last-olive.mp4
 טקסט לפוסט:
 ארבעה אנשים, זית אחד, ואפס מתנדבים. מי אצלכם בצוות תמיד אומר "קחו אתם"? תייגו 🫒
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מתי אוכלים?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-21-2000-when-do-we-eat.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-21-2000-when-do-we-eat.mp4
 טקסט לפוסט:
 השאלה החמישית של כל ליל סדר. מי אצלכם שואל אותה ראשון, הילדים או המרק? 🍲
 

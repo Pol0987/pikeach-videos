@@ -1,7 +1,7 @@
 יום רביעי 20.1.2027
 
 12:30 | שאלה 5
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-20-1230-exam-question.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-20-1230-exam-question.mp4
 טקסט לפוסט:
 יצא לכם 372? בהצלחה בבחינות. לא יצא? תייגו את מי שהיה פותר את זה באמצע משמרת ✏️
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | כמה מהן נוספות?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-20-2000-night-quiz.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-20-2000-night-quiz.mp4
 טקסט לפוסט:
 ענו לפני הינשוף: כמה שעות נוספות יש במשמרת 22:00 עד 06:00? תייגו חברים מהלילה שהיו לוחצים על 0 רק בשביל המזרן 🦉
 

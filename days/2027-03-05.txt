@@ -1,7 +1,7 @@
 יום שישי 5.3.2027
 
 10:00 | רק מהמותן ומעלה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-05-1000-video-bottom-half.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-05-1000-video-bottom-half.mp4
 טקסט לפוסט:
 מה אתם לובשים מתחת לחליפה בישיבת וידאו? אצלנו הכול יוצא החוצה כשמישהו קם. תייגו את מי שתמיד "קפא" 🏖️
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | 7 שימושים לתלוש
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-05-1530-payslip-origami.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-05-1530-payslip-origami.mp4
 טקסט לפוסט:
 ספרנו שבעה שימושים לתלוש השכר, והחתול בטוח שהרביעי הוא הכי טוב. מה עשיתם עם התלוש האחרון שלכם? 🐈‍⬛
 

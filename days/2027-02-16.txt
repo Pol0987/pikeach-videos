@@ -1,7 +1,7 @@
 יום שלישי 16.2.2027
 
 12:30 | למי יום הולדת?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-16-1230-birthday-surprise.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-16-1230-birthday-surprise.mp4
 טקסט לפוסט:
 חיפשנו במסעדה, באוטובוס ואצל רופאת השיניים. גם את הדוב הערנו. תייגו מישהו שעבד ביום ההולדת שלו 🎂
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הקופה מדברת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-16-2000-piggy-diary.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-16-2000-piggy-diary.mp4
 טקסט לפוסט:
 שש שנים היא התכוננה לפטיש. אף אחד לא סיפר לה על הפקק. 🐷
 על מה אתם חוסכים עכשיו? ותייגו מישהו שתמיד לוקח ״רק לפיצה אחת״.

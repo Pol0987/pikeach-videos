@@ -1,7 +1,7 @@
 יום שני 11.1.2027
 
 12:30 | הלקוח הכי מוזר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-11-1230-deliver-to-myself.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-11-1230-deliver-to-myself.mp4
 טקסט לפוסט:
 הזמין, חיכה, פתח לעצמו את הדלת והשאיר טיפ 😅 גם אתם הייתם פעם הלקוח של עצמכם? תייגו שליח או שליחה שיבינו.
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | איפה החניתי?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-11-2000-came-by-bus.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-11-2000-came-by-bus.mp4
 טקסט לפוסט:
 תייגו חברים שעדיין מחפשים את האוטו בחניון 🚌
 

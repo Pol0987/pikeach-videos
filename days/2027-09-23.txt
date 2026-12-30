@@ -1,7 +1,7 @@
 יום חמישי 23.9.2027
 
 12:30 | חיבוק קבוצתי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-23-1230-paint-hug.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-23-1230-paint-hug.mp4
 טקסט לפוסט:
 כולם רצו להיות מיוחדים, ובסוף יצא מזה משהו שכל הצוות צריך בעשר בבוקר. מי אצלכם במשמרת הוא החלב? ☕
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | סיור בסלסלה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-23-2000-fruit-basket-tour.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-23-2000-fruit-basket-tour.mp4
 טקסט לפוסט:
 כמה זמן שורדת אצלכם סלסלת פירות מהרגע שנכנסתם הביתה? אנחנו מהמרים על עשר דקות, והאננס מקווה ליותר 🍍
 

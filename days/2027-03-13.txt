@@ -1,7 +1,7 @@
 יום שבת 13.3.2027
 
 18:30 | זהירות, הצלחת חמה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-13-1830-plate-hot.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-13-1830-plate-hot.mp4
 טקסט לפוסט:
 תייגו את מי שאמרו להם "חם", והאצבע כבר הייתה בדרך 🔥
 
@@ -12,7 +12,7 @@
 ----------
 
 21:00 | הכרטיס לא עובד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-13-2100-room-key-card.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-13-2100-room-key-card.mp4
 טקסט לפוסט:
 תייגו את מי שאצלם זה תמיד עובד בפעם הראשונה 🌹
 

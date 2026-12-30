@@ -1,7 +1,7 @@
 יום שלישי 1.6.2027
 
 12:30 | שיער של קסדה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-01-1230-helmet-hair.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-01-1230-helmet-hair.mp4
 טקסט לפוסט:
 תייגו שליח שמוריד קסדה, ואף אחד לא יודע מה יצא הפעם 🦢
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | לבית עם החתול
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-01-2000-postman-letter.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-01-2000-postman-letter.mp4
 טקסט לפוסט:
 ומה כתוב על הבית שלכם: מספר, או "זה עם החתול"? 🐈
 

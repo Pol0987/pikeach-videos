@@ -1,7 +1,7 @@
 יום שני 25.1.2027
 
 12:30 | ענן מזמין שולחן
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-25-1230-cloud-orders.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-25-1230-cloud-orders.mp4
 טקסט לפוסט:
 מוציאים, מכניסים, מוציאים, מכניסים. ובסוף הוא רק רצה שוקו חם ☁️ תייגו מלצרים שמכירים את הענן הזה אישית.
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | התמונה בתג
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-25-2000-badge-photo.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-25-2000-badge-photo.mp4
 טקסט לפוסט:
 תייגו את מי שהתג כבר לא מזהה 📸
 

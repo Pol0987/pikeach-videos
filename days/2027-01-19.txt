@@ -1,7 +1,7 @@
 יום שלישי 19.1.2027
 
 12:30 | פרידה קשה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-19-1230-onion-farewell.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-19-1230-onion-farewell.mp4
 טקסט לפוסט:
 תייגו את מי שקילף היום בצלים וסיפר לכולם שזו אלרגיה 🧅
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | אגם הארגזים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-19-2000-forklift-ballet.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-19-2000-forklift-ballet.mp4
 טקסט לפוסט:
 גם אצלכם במחסן קורים דברים אחרי חצות? תייגו את מי שרוקד במשמרת כשאף אחד לא מסתכל 🩰
 

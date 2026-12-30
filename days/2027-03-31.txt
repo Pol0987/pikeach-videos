@@ -1,7 +1,7 @@
 יום רביעי 31.3.2027
 
 12:30 | נגד הרוח
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-31-1230-against-the-wind.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-31-1230-against-the-wind.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד מדווש ראשון, וכולם נוסעים מאחוריו בנחת 🚴
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הפסקה על שעון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-31-2000-chess-clock-lunch.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-31-2000-chess-clock-lunch.mp4
 טקסט לפוסט:
 תייגו את מי שאוכלים איתו בהפסקה, ומי מכם תמיד לוקח את הצ'יפס האחרון? 🍟
 

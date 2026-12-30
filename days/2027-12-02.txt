@@ -1,7 +1,7 @@
 יום חמישי 2.12.2027
 
 12:30 | גרב לענק
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-02-1230-windsock-thief.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-02-1230-windsock-thief.mp4
 טקסט לפוסט:
 גם אצלכם נעלם תמיד רק גרב אחד? אולי למישהו למעלה פשוט קר ברגליים 🧦
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הזרת והשולחן
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-02-2000-little-toe.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-02-2000-little-toe.mp4
 טקסט לפוסט:
 סוף סוף יש הסבר: השולחן באמת זז. מי הרהיט הכי מסוכן אצלכם בבית? 🦶
 

@@ -1,7 +1,7 @@
 יום שבת 16.10.2027
 
 20:30 | החוטים של הבוקר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-16-2030-puppets-take-over.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-16-2030-puppets-take-over.mp4
 טקסט לפוסט:
 ככה זה נראה כשהגוף כבר בעבודה והראש עוד בכרית. תייגו את מי שעובד על חוטים עד הקפה השני ☕
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | סחוטים לגמרי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-16-2200-wrung-out.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-16-2200-wrung-out.mp4
 טקסט לפוסט:
 סמנו פה מישהו שצריך לתלות בעדינות, עם שני אטבים, עד מחר בבוקר 🧺
 

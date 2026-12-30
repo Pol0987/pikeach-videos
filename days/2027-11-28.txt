@@ -1,7 +1,7 @@
 יום ראשון 28.11.2027
 
 12:30 | איפה שמתי את האגוז
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-28-1230-squirrel-ribbon.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-28-1230-squirrel-ribbon.mp4
 טקסט לפוסט:
 "אני אזכור את זה" הוא המשפט הכי בטוח שנאמר אי פעם לפני ששכחתם. מה הדבר האחרון שהחבאתם ולא מצאתם? 🐿️
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | הקופים של הקולבים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-28-2000-hanger-monkeys.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-28-2000-hanger-monkeys.mp4
 טקסט לפוסט:
 כשהבגדים נגמרים, הקולבים נשארים לבד בחנות ומתחילים לזוז. תייגו את מי שהרימה איתכם את המבצע הזה עד הקולב האחרון 🐒
 

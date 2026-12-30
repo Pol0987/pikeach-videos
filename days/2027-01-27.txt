@@ -1,7 +1,7 @@
 יום רביעי 27.1.2027
 
 12:30 | עם שקית?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-27-1230-the-belt.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-27-1230-the-belt.mp4
 טקסט לפוסט:
 ביפ. ביפ. פרה. ביפ. מה הדבר הכי מוזר שעבר לכם בקופה? 🛒
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הרגליים סיימו
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-27-2000-legs-went-home.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-27-2000-legs-went-home.mp4
 טקסט לפוסט:
 בחמש בדיוק הן לקחו תיק והלכו, ואנחנו עוד עם פן ביד. תייגו את מי שעומד על הרגליים כל היום 🦩
 

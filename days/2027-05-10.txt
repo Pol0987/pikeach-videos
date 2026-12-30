@@ -1,7 +1,7 @@
 יום שני 10.5.2027
 
 12:30 | צנצנת של שעות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-10-1230-hour-in-jar.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-10-1230-hour-in-jar.mp4
 טקסט לפוסט:
 איזו שעה במשמרת שלכם אסור לפתוח לעולם? כתבו לנו מה כתוב על התווית 🫙
 

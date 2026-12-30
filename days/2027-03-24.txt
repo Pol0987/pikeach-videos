@@ -1,7 +1,7 @@
 יום רביעי 24.3.2027
 
 12:30 | טיפה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-24-1230-plumber-drip.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-24-1230-plumber-drip.mp4
 טקסט לפוסט:
 סגרנו ברז אחד, נפתחו ארבעה. מאיפה טפטף לכם הכי מוזר? 💧
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | השעה שנגנבה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-24-2000-stolen-hour.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-24-2000-stolen-hour.mp4
 טקסט לפוסט:
 מי גנב לנו שעה? 🕑
 

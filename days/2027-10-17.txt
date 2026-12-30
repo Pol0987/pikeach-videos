@@ -1,7 +1,7 @@
 יום ראשון 17.10.2027
 
 12:30 | ראש, גוף, רגליים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-17-1230-three-flap-worker.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-17-1230-three-flap-worker.mp4
 טקסט לפוסט:
 בבוקר טבח, בצהריים שליח, בערב בריכה. תייגו את האדם שמחליף אצלכם הכי הרבה כובעים ביום אחד 🤿
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | שן הבינה איחרה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-17-2000-wisdom-tooth.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-17-2000-wisdom-tooth.mp4
 טקסט לפוסט:
 כולם צרחו בתמונה, רק אחת עצמה עיניים. את מי מהחברים שלכם זה מזכיר?
 

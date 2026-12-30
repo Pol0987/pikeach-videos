@@ -1,7 +1,7 @@
 יום שבת 21.8.2027
 
 20:30 | החול בוער
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-21-2030-hot-footprints.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-21-2030-hot-footprints.mp4
 טקסט לפוסט:
 המרחק מהקיוסק למים: 40 צעדים. בחול של אוגוסט: 40 צעדים ותפילה. תייגו את מי שתמיד שוכחים את הכפכפים 🩴
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | הקוף של המחט
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-21-2200-monkey-in-the-needle.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-21-2200-monkey-in-the-needle.mp4
 טקסט לפוסט:
 עוד רגע זה נכנס, רק עוד רגע... מי אצלכם בבית משחיל בפעם הראשונה, ומי מעביר את המחט הלאה? תייגו אותו 🐒
 

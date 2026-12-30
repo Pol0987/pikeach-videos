@@ -1,7 +1,7 @@
 יום שבת 4.12.2027
 
 18:30 | מילה לכל צלצול
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-04-1830-bell-rope-chat.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-04-1830-bell-rope-chat.mp4
 טקסט לפוסט:
 ארבעים צלצולים, כל הרחוב ער, וכוס קפה אחת. איך אתם הייתם מזמינים? ☕
 
@@ -12,7 +12,7 @@
 ----------
 
 21:00 | ערפל על מקל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-04-2100-candy-floss-fog.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-04-2100-candy-floss-fog.mp4
 טקסט לפוסט:
 יצאה לטאטא קצת ערפל לפני שהעיר מתעוררת, וקיבלה מחיאות כפיים מעומדות 👏 מי אצלכם כבר עובד כשעוד לא רואים את הכביש?
 

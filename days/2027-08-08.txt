@@ -1,7 +1,7 @@
 יום ראשון 8.8.2027
 
 12:30 | מצאו מי בהפסקה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-08-1230-lens-toasts-the-sandwich.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-08-1230-lens-toasts-the-sandwich.mp4
 טקסט לפוסט:
 רמז: חפשו מישהו שמריח כמו טוסט. כמה זוגות עיניים ספרתם בין העציצים? כתבו לנו מספר 🧀
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | עגבניות מתביישות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-08-2000-blushing-tomatoes.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-08-2000-blushing-tomatoes.mp4
 טקסט לפוסט:
 איזו מחמאה בעבודה הצליחה להאדים אתכם עד האוזניים? ספרו, אנחנו כבר אדומים 🍅
 

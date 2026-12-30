@@ -1,7 +1,7 @@
 יום שלישי 23.3.2027
 
 12:30 | הכריך של 4 בבוקר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-23-1230-night-snack.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-23-1230-night-snack.mp4
 טקסט לפוסט:
 יש אנשים שפותחים נייר כסף בשקט, ויש אנשים שמעירים את הירח. תייגו את מי שתמיד מבקש "רק ביס" 🌙
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מחזירים משלוח
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-23-2000-bigger-basket.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-23-2000-bigger-basket.mp4
 טקסט לפוסט:
 מי עצר ראשון אצלכם? תייגו את השכנים שהחזירו לכם סל גדול יותר. חג פורים שמח 🎭
 

@@ -1,7 +1,7 @@
 יום שישי 30.7.2027
 
 10:00 | כמה זה יוצא?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-30-1000-picture-sum.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-30-1000-picture-sum.mp4
 טקסט לפוסט:
 ספל, כרית ושעון מעורר. יש רק תשובה אחת נכונה, ומי שכפל לפני שחיבר כבר בדרך הנכונה. כתבו כמה יצא לכם ותייגו את מי שיירדם באמצע 😴
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | סימני שיזוף
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-30-1530-tan-line-beach.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-30-1530-tan-line-beach.mp4
 טקסט לפוסט:
 השמש שומרת קורות חיים. איזה סימן נשאר לכם מהעבודה הקיץ? ומי אצלכם זוהר בחושך? 🌞
 

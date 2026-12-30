@@ -1,7 +1,7 @@
 יום רביעי 22.9.2027
 
 12:30 | מפה על הלחי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-22-1230-pillow-crease-map.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-22-1230-pillow-crease-map.mp4
 טקסט לפוסט:
 הכרית ציירה, ואתם הגעתם ככה למשמרת. עד איזו שעה הסימנים נשארים אצלכם? 🛵
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הפקק של הבוקר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-22-2000-pull-the-plug.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-22-2000-pull-the-plug.mp4
 טקסט לפוסט:
 סוף סוף מצאנו מי שם אותו שם. תייגו את מי שכותב "אני עוד חמש דקות" כשהוא עדיין בחניה של הבית 🚗
 

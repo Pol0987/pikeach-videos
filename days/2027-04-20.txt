@@ -1,7 +1,7 @@
 יום שלישי 20.4.2027
 
 12:30 | כיביתי?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-20-1230-left-the-stove.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-20-1230-left-the-stove.mp4
 טקסט לפוסט:
 הגז כבוי, הדלת כנראה נעולה, והראש כבר בחדשות. מה אתם תמיד חוזרים לבדוק? 🔥
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | פותחים דלת לאליהו
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-20-2000-door-for-elijah.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-20-2000-door-for-elijah.mp4
 טקסט לפוסט:
 תייגו מישהו שמגיע לסדר ישר מהמשמרת 🍷
 

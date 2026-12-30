@@ -1,7 +1,7 @@
 יום שישי 15.1.2027
 
 10:00 | מי מעיר את מי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-15-1000-wake-the-rooster.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-15-1000-wake-the-rooster.mp4
 טקסט לפוסט:
 תייגו את מי שכבר בעבודה כשהתרנגול עוד ישן 🐓
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | הנדנדה של שבת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-15-1530-seesaw.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-15-1530-seesaw.mp4
 טקסט לפוסט:
 ארגז של 8 שעות מול ארגז של 8 שעות. מדדנו, דפקנו, אפילו טעמנו. תייגו את מי שעובד איתכם בשבת 🛝
 

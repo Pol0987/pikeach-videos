@@ -1,7 +1,7 @@
 יום ראשון 7.2.2027
 
 12:30 | עצרו לרגע
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-07-1230-crossing-guard.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-07-1230-crossing-guard.mp4
 טקסט לפוסט:
 אם היה לכם תמרור שעוצר את כל העולם לדקה אחת, מה הייתם עושים קודם? אצלנו ברור שקפה ☕
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | המשמרת שאחרי המשמרת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-07-2000-baby-shift.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-07-2000-baby-shift.mp4
 טקסט לפוסט:
 ההנהלה בבית קטנה, אבל קשוחה. תייגו הורה שיוצא ממשמרת אחת ונכנס ישר לשנייה 🍼
 

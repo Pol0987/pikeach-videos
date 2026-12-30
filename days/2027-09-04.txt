@@ -1,7 +1,7 @@
 יום שבת 4.9.2027
 
 20:30 | הקש של העורבים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-04-2030-straw-crow.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-04-2030-straw-crow.mp4
 טקסט לפוסט:
 ביקשו להבריח אותם, אז הם פתחו עסק. מי אצלכם בעבודה היה בונה גרסה גדולה פי חמש רק בשביל העיקרון? 🌾
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | לא לשכוח!!!
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-04-2200-note-to-remember.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-04-2200-note-to-remember.mp4
 טקסט לפוסט:
 היא השקתה עציצים, התקשרה לסבתא, החזירה ספר ושימחה אדם זר, והכול בגלל פתק אחד בלי הסבר. מה כתוב אצלכם על הפתק שאף אחד כבר לא מבין? 📝
 

@@ -1,7 +1,7 @@
 יום חמישי 10.6.2027
 
 12:30 | התמונה עקומה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-10-1230-crooked-picture.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-10-1230-crooked-picture.mp4
 טקסט לפוסט:
 יש אנשים שלא מסוגלים לעבור ליד תמונה עקומה בלי ליישר. תייגו אחד כזה, בעדינות 🖼️
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | חולצה לבנה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-10-2000-white-shirt.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-10-2000-white-shirt.mp4
 טקסט לפוסט:
 חג שבועות, לבן על לבן, ומשמרת במסעדה. כמה זמן החולצה שלכם החזיקה? 🤍
 

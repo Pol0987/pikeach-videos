@@ -1,7 +1,7 @@
 יום שלישי 14.9.2027
 
 12:30 | הסדין עם הגומי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-14-1230-folded-by-the-sheet.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-14-1230-folded-by-the-sheet.mp4
 טקסט לפוסט:
 תוצאה סופית: סדין 1, בני אדם 0. אם פעם הצלחתם לקפל אחד כזה עד הסוף, ספרו לנו איך. אם לא, המדף עוד פנוי 🧺
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | האדום והירוק נחים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-14-2000-red-figure-sits.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-14-2000-red-figure-sits.mp4
 טקסט לפוסט:
 אחד עומד מהבוקר, השני הולך מהבוקר, ושניהם בטוחים שלשני יותר קל. ואתם, עומדים או הולכים כל המשמרת?
 

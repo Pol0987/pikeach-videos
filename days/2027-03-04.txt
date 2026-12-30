@@ -1,7 +1,7 @@
 יום חמישי 4.3.2027
 
 12:30 | המשורר של המשמרת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-04-1230-receipt-poet.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-04-1230-receipt-poet.mp4
 טקסט לפוסט:
 ביקשו ממנו שורה אחת. יצאו שלוש מערכות ומחזה 🪶 תייגו את מי שכותב מגילה גם בקבוצה של העבודה.
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | ימי השבוע במשרד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-04-2000-monday-person.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-04-2000-monday-person.mp4
 טקסט לפוסט:
 שמו בריח, שרשרת וקרש, ויום חופש יצא דרך סדק בחלון 🐈 ואתם, איזה יום אתם בעבודה?
 

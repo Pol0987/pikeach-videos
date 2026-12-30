@@ -1,7 +1,7 @@
 יום ראשון 14.3.2027
 
 12:30 | מחלקת הד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-14-1230-echo-valley.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-14-1230-echo-valley.mp4
 טקסט לפוסט:
 מה הדבר הכי מוזר שצעקתם בסוף חודש? 🏔️ ההד מבטיחה להחזיר, מילה במילה.
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הטיפ הבלתי נראה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-14-2000-invisible-tip.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-14-2000-invisible-tip.mp4
 טקסט לפוסט:
 מה הדבר הכי מוזר שהשאירו לכם בתוך החשבון? 🌿 הקיסם, אגב, עדיין מחזיק.
 

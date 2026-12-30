@@ -1,7 +1,7 @@
 יום שלישי 12.10.2027
 
 12:30 | הירח קופץ בחבל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-12-1230-moon-skips-rope.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-12-1230-moon-skips-rope.mp4
 טקסט לפוסט:
 עכשיו ברור למה יש לילות שנגמרים מהר ולילות שלא נגמרים. מי אצלכם ער עכשיו? 🌙
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | אי של יום עבודה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-12-2000-calendar-islands.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-12-2000-calendar-islands.mp4
 טקסט לפוסט:
 יום שלישי אחד לבד, בין חג לחג. למי מכם יש השבוע אי כזה? ספרו כמה ימי עבודה הצלחתם למצוא 🏝️
 

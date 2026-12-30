@@ -1,7 +1,7 @@
 יום שלישי 9.2.2027
 
 12:30 | מרק גלידה חם
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-09-1230-ice-cream-weather.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-09-1230-ice-cream-weather.mp4
 טקסט לפוסט:
 המלצה של השף: לאכול לאט, במיוחד אם אתם אנשי שלג. מה הדבר הכי מוזר שמכרתם בעונה הלא נכונה? 🍦
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הפסיכולוג עם ההגה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-09-2000-taxi-advice.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-09-2000-taxi-advice.mp4
 טקסט לפוסט:
 שאלו רק "לאן?" ויצאו עם סיפור חיים שלם. נהגי מוניות, מה הדבר הכי מפתיע שסיפרו לכם מהמושב האחורי? 🚕
 

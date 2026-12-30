@@ -1,7 +1,7 @@
 יום שישי 7.5.2027
 
 10:00 | אפשר לחזור על זה?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-07-1000-letters-in-the-glass.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-07-1000-letters-in-the-glass.mp4
 טקסט לפוסט:
 שבעה חורים בזכוכית, ואף אחד מהם לא בגובה הפה. מה הדבר הכי מוזר ששמעתם במקום מה שהלקוח באמת אמר? 🎟️
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | לנסות?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-07-1530-perfume-cloud.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-07-1530-perfume-cloud.mp4
 טקסט לפוסט:
 התחיל בנייר קטן ונגמר במשפחה חדשה. איזה ריח מהעבודה עוד הולך איתכם הביתה? 🌿
 

@@ -1,7 +1,7 @@
 יום חמישי 14.10.2027
 
 12:30 | התריס של העין
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-14-1230-eyelid-shutter.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-14-1230-eyelid-shutter.mp4
 טקסט לפוסט:
 השעון מצלצל, הצוות עולה למשמרת, ורק אז מתברר שהיום בכלל לא עובדים. מה הדבר הראשון שעשיתם בפעם האחרונה שהתעוררתם בחמש ביום חופש? 😴
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | בונים כל השנה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-14-2000-two-chairs-and-a-sheet.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-14-2000-two-chairs-and-a-sheet.mp4
 טקסט לפוסט:
 שני כיסאות, סדין אחד, אפס אישורים. מי אצלכם במשפחה בונה הכי מהר, הילדים או בעלי המקצוע? 🏗️
 

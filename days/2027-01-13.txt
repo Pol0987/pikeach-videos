@@ -1,7 +1,7 @@
 יום רביעי 13.1.2027
 
 12:30 | נסו שוב
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-13-1230-try-again-banana.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-13-1230-try-again-banana.mp4
 טקסט לפוסט:
 ניסינו אצבע, מרפק, רגל ואפילו את יוסי, והשעון בשלו. תייגו את מי ששעון הנוכחות אף פעם לא מזהה 🍌
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | פשוט תקראו לי שושנה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-13-2000-name-tag.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-13-2000-name-tag.mp4
 טקסט לפוסט:
 תייגו מישהו מהעבודה שקוראים לו בשם אחר לגמרי, ואף אחד כבר לא זוכר למה 🌷
 

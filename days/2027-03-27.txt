@@ -1,7 +1,7 @@
 יום שבת 27.3.2027
 
 20:30 | הפלס לא משתף פעולה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-27-2030-bubble-level.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-27-2030-bubble-level.mp4
 טקסט לפוסט:
 כל קיר עקום בעולם? זה הוא. תייגו את מי שתמיד אומר "זה כמעט ישר" 🧱
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | המילה הקסומה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-27-2200-magic-word.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-27-2200-magic-word.mp4
 טקסט לפוסט:
 תייגו את מי שכבר במעיל לפני שסיימתם את המשפט 🧥
 

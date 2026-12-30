@@ -1,7 +1,7 @@
 יום ראשון 15.8.2027
 
 12:30 | פס ההאטה מתפנק
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-15-1230-speed-bump-spa.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-15-1230-speed-bump-spa.mp4
 טקסט לפוסט:
 תייגו את מי שגם צריכים משאית על הגב אחרי המשמרת הזאת 🚚
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מאחורי המים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-15-2000-behind-the-cooler.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-15-2000-behind-the-cooler.mp4
 טקסט לפוסט:
 המאמן הכי טוב שלי הוא מתקן המים במשרד. עד שמישהי באה עם דלי. תייגו את מי שתמיד מסיים את המים 💧
 

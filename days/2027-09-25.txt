@@ -1,7 +1,7 @@
 יום שבת 25.9.2027
 
 20:30 | שקית מלאה אוויר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-25-2030-five-chips-hall.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-25-2030-five-chips-hall.mp4
 טקסט לפוסט:
 חמישה צ'יפסים, דירת ענק, ותור לאוטובוס לפינה השנייה. מי אצלכם פותח שקית ומתחיל לספור? 🥔
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | צוות החלום
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-25-2200-dream-stage-crew.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-25-2200-dream-stage-crew.mp4
 טקסט לפוסט:
 עכשיו ברור למה החלום אחרי הנודניק תמיד קצת מוזר. כמה פעמים ביקשתם הבוקר עוד 5 דקות? 😴
 

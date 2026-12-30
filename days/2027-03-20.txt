@@ -1,7 +1,7 @@
 יום שבת 20.3.2027
 
 18:30 | קומקום שמסתכלים עליו
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-20-1830-kettle-watch.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-20-1830-kettle-watch.mp4
 טקסט לפוסט:
 תייגו את מי שעומד ליד הקומקום כל ההפסקה, ובסוף חוזר למשמרת בלי תה ☕
 
@@ -12,7 +12,7 @@
 ----------
 
 21:00 | יום ולילה מחליפים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-20-2100-day-night-handover.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-20-2100-day-night-handover.mp4
 טקסט לפוסט:
 מי אצלכם במשמרת תמיד אומר "לא, קח אתה"? תייגו 🌗
 

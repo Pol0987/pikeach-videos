@@ -1,7 +1,7 @@
 יום שבת 27.11.2027
 
 18:30 | חוטים עד למעלה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-27-1830-strings-all-the-way.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-27-1830-strings-all-the-way.mp4
 טקסט לפוסט:
 לכל אחד יש מישהו שמושך לו בחוט, וגם לו יש מישהו. באיזו קומה אתם יושבים? 🎭
 
@@ -12,7 +12,7 @@
 ----------
 
 21:00 | הבועה שלי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-27-2100-soap-bubble-break.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-27-2100-soap-bubble-break.mp4
 טקסט לפוסט:
 שתי כוסות תה, אפס ארגזים, ואף אחד לא שואל איפה הסולם. את מי הייתם מכניסים איתכם לבועה? 🫧
 

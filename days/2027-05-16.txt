@@ -1,7 +1,7 @@
 יום ראשון 16.5.2027
 
 12:30 | אפשר רגע?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-16-1230-open-space.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-16-1230-open-space.mp4
 טקסט לפוסט:
 תייגו את מי שאומר "רק שאלה קטנה" ונשאר חצי שעה. כמה "רגע" היו לכם היום? 🪨
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | שרב כבד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-16-2000-heatwave-egg.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-16-2000-heatwave-egg.mp4
 טקסט לפוסט:
 הענן היחיד בעיר, וכולם אחריו. עם מי הייתם רצים לצל? תייגו ☁️
 

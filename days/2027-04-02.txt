@@ -1,7 +1,7 @@
 יום שישי 2.4.2027
 
 10:00 | פריט לא צפוי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-02-1000-self-checkout.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-02-1000-self-checkout.mp4
 טקסט לפוסט:
 דינוזאור? בסדר. חלב? קריאה לעובד 🥛 תייגו את מי ששומע "פריט לא צפוי" גם בחלום.
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | מחליפים משמרת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-02-1530-swap-chain.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-02-1530-swap-chain.mp4
 טקסט לפוסט:
 14 החלפות, ובסוף כולם עם המשמרת המקורית. והעז פותחת בראשון. תייגו את מי שתמיד כותב בקבוצה "מי לוקח לי את שישי?" 🐐
 

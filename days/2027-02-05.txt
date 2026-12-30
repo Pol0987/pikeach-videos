@@ -1,7 +1,7 @@
 יום שישי 5.2.2027
 
 10:00 | מה שנכנס, נכנס
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-05-1000-pita-stretch.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-05-1000-pita-stretch.mp4
 טקסט לפוסט:
 כל דוכן מכיר את הלקוח של "ועוד קצת". מה הדבר הכי מוזר שביקשו מכם להכניס לפיתה? 🧆
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | האבולוציה של המשמרת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-05-1530-evolution-chart.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-05-1530-evolution-chart.mp4
 טקסט לפוסט:
 באיזה שלב אתם עכשיו: זקופוס, כפופוס, נשנושוס, זוחלוס או דג? תכתבו בתגובות, ובלי בושה 🐟
 

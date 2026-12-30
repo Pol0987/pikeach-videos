@@ -1,7 +1,7 @@
 יום חמישי 19.8.2027
 
 12:30 | המעלית שמפחדת מגובה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-19-1230-lift-takes-stairs.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-19-1230-lift-takes-stairs.mp4
 טקסט לפוסט:
 כל בניין צריך מעלית שמגיעה, גם אם היא מגיעה ברגל. תייגו מישהו שמחזיק חזק במעקה כבר בקומה שתיים 🛗
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | עוד זוג ידיים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-19-2000-paper-chain-waiters.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-19-2000-paper-chain-waiters.mp4
 טקסט לפוסט:
 עשרים ידיים, ואף אחת לא יכולה לקחת קערה. תייגו את מי שתמיד אומר ״רגע, אני בא״ עם שלוש צלחות ביד.
 

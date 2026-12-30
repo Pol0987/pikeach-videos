@@ -1,7 +1,7 @@
 יום שני 15.3.2027
 
 12:30 | העכבר לא זז
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-15-1230-mouse-wont-move.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-15-1230-mouse-wont-move.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד מתקשרים לתמיכה הטכנית, ובסוף מסתבר שזה לא המחשב 🐭
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | רק נקודה קטנה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-15-2000-tattoo-name.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-15-2000-tattoo-name.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד אומרים "רק משהו קטן", ויוצאים עם כפר שלם ורכבת 🚂
 

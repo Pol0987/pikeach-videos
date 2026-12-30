@@ -1,7 +1,7 @@
 יום שבת 5.6.2027
 
 20:30 | איחור קטן
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-05-2030-forty-years-late.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-05-2030-forty-years-late.mp4
 טקסט לפוסט:
 60 שנה הוא חיכה לספר, והסבלנות עוד שם. תייגו את מי שעדיין לא החזיר לכם ספר 📚
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | בלי לרשום
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-05-2200-waiter-memory.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-05-2200-waiter-memory.mp4
 טקסט לפוסט:
 "הכול פה, בראש." תייגו מלצר או מלצרית שזוכרים הזמנה של עשרה אנשים בלי פנקס 🍚
 

@@ -1,7 +1,7 @@
 יום שלישי 30.11.2027
 
 12:30 | הסימן ששותק
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-30-1230-rest-sign-on-the-staff.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-30-1230-rest-sign-on-the-staff.mp4
 טקסט לפוסט:
 הסימן הכי חכם בכל הדף הוא זה שלא עושה כלום. מי אצלכם במשמרת הוא התו שרץ, ומי יושב בכורסה עם התה? 🎵
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | נכנסים מהקור
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-30-2000-fog-on-the-glasses.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-30-2000-fog-on-the-glasses.mp4
 טקסט לפוסט:
 חמש דקות ראשונות של כל בוקר חורפי: אומרים שלום למי שאפשר ומקווים שזה בן אדם. למי עוד המשקפיים מתכסים בכניסה? 🤓
 

@@ -1,7 +1,7 @@
 יום חמישי 11.2.2027
 
 12:30 | תנור אחד, 12 עובדים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-11-1230-heater-penguins.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-11-1230-heater-penguins.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד תופס את המקום באמצע, הכי קרוב לתנור 🐧
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הסידור הגיע
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-11-2000-roster-tetris-magnets.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-11-2000-roster-tetris-magnets.mp4
 טקסט לפוסט:
 כל שבוע מחדש אותו מתח, כל שבוע אותו סידור. תייגו את מי ששואלים בקבוצה "נו, עלה?" 🏆
 

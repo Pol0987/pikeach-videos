@@ -1,7 +1,7 @@
 יום שבת 19.6.2027
 
 20:30 | הערסל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-19-2030-wild-hammock.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-19-2030-wild-hammock.mp4
 טקסט לפוסט:
 כמה שניות אתם מחזיקים על ערסל לפני שהוא זורק אתכם? 🤠
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | כמה פריטים?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-19-2200-fitting-room.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-19-2200-fitting-room.mp4
 טקסט לפוסט:
 הכי חשוב לעבוד עם לקוחות שיודעים מה הם רוצים. תייגו מישהו שהיה נכנס לתא עם שלושה פריטים ויוצא בלי כלום 🐴
 

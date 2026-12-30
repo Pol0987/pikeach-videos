@@ -1,7 +1,7 @@
 יום שישי 3.12.2027
 
 10:00 | רק עד הקרסול
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-03-1000-only-up-to-the-ankle.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-03-1000-only-up-to-the-ankle.mp4
 טקסט לפוסט:
 מי אצלכם הופך כל רצפה לרחבה? תייגו, הרצפה כבר מבריקה 💃
 
@@ -12,7 +12,7 @@
 ----------
 
 13:30 | חמש בערב, לילה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-03-1330-night-at-five.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-03-1330-night-at-five.mp4
 טקסט לפוסט:
 יוצאים מהעבודה, מסתכלים על השמיים, והגוף כבר בטוח שצריך לישון. באיזו שעה אתם באמת נרדמים בחורף? 🌙
 

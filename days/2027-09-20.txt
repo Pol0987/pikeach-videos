@@ -1,7 +1,7 @@
 יום שני 20.9.2027
 
 12:30 | רק מצמצתי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-20-1230-blink-and-bus-moved.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-20-1230-blink-and-bus-moved.mp4
 טקסט לפוסט:
 אחרי משמרת ארוכה, הדרך הביתה נמשכת בדיוק חמישה מצמוצים 😴 באיזו תחנה אתם התעוררתם פעם?
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | פרפרים בבטן
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-20-2000-butterflies-nervous.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-20-2000-butterflies-nervous.mp4
 טקסט לפוסט:
 מסתבר שגם לפרפרים יש פרפרים 🦋 תייגו מישהו שמתחיל השבוע עבודה חדשה, ותכתבו לו שיהיה בסדר.
 

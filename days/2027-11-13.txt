@@ -1,7 +1,7 @@
 יום שבת 13.11.2027
 
 18:30 | הנקודה למטה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-13-1830-progress-bar-man.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-13-1830-progress-bar-man.mp4
 טקסט לפוסט:
 תייגו את מי שבודק כל רבע שעה כמה עוד נשאר לסרטון. יש מי שסוחב אותו 🥙
 
@@ -12,7 +12,7 @@
 ----------
 
 21:00 | יש מקום מתחת?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-13-2100-poncho-express.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-13-2100-poncho-express.mp4
 טקסט לפוסט:
 הפונצ'ו היחיד בעיר עם יותר נוסעים מקו 18, ובלי לחכות בתחנה. תייגו את מי שהייתם מכניסים פנימה בגשם ☔
 

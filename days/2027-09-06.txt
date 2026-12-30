@@ -1,7 +1,7 @@
 יום שני 6.9.2027
 
 12:30 | מחברים נקודות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-06-1230-dots-that-make-a-bed.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-06-1230-dots-that-make-a-bed.mp4
 טקסט לפוסט:
 מה ראיתם קודם, אונייה, טירה או ג'ירפה? ומי ידע כבר מהנקודה הראשונה שזאת מיטה? 😴
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הזנב גילה הכול
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-06-2000-tail-tells.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-06-2000-tail-tells.mp4
 טקסט לפוסט:
 הפנים מגרניט, הזנב בן שלושה חודשים 🐶 תייגו חבר או חברה שלא מצליחים להסתיר כשהם שמחים.
 

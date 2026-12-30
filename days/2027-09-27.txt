@@ -1,7 +1,7 @@
 יום שני 27.9.2027
 
 12:30 | הכתוביות עולות הביתה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-27-1230-credits-lift.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-27-1230-credits-lift.mp4
 טקסט לפוסט:
 איך הייתם רושמים את עצמכם בכתוביות של המשמרת האחרונה? "בתפקיד הראשי: ____" 🎬
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הגומייה מהעבודה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-27-2000-rubber-band-home.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-27-2000-rubber-band-home.mp4
 טקסט לפוסט:
 לתייג את מי שיצא מהמשמרת, אבל העבודה עוד מחזיקה אותו בחגורה.
 

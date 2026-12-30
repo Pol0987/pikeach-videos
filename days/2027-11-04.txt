@@ -1,7 +1,7 @@
 יום חמישי 4.11.2027
 
 12:30 | פתית אחד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-04-1230-one-snowflake.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-04-1230-one-snowflake.mp4
 טקסט לפוסט:
 כל החיים הוא התכונן לרגע הזה, והרגע שקל פחות מגרם. למי מכם יצא לחכות משמרת שלמה לדבר אחד קטן? ❄️
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | יומו של כיסא
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-04-2000-eclipse-on-the-square.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-04-2000-eclipse-on-the-square.mp4
 טקסט לפוסט:
 ומתי אתם ישבתם היום בפעם הראשונה? תייגו את מי שעוד עומד 🪑
 

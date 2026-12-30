@@ -1,7 +1,7 @@
 יום רביעי 3.11.2027
 
 12:30 | קווק בכל צעד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-03-1230-frog-in-the-boot.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-03-1230-frog-in-the-boot.mp4
 טקסט לפוסט:
 נכנסתם למשמרת בשקט, ורק הנעליים סיפרו לכולם שיורד גשם. איזה צליל עושות הנעליים שלכם? 🐸
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הפלמינגו שלמטה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-03-2000-flamingo-below.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-03-2000-flamingo-below.mp4
 טקסט לפוסט:
 מי אצלכם עומד כל היום על הרגליים וגם מחייך? תייגו, שידעו שראיתם 🦩
 

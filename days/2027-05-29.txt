@@ -1,7 +1,7 @@
 יום שבת 29.5.2027
 
 20:30 | ננעלתי בחוץ
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-29-2030-locksmith-own.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-29-2030-locksmith-own.mp4
 טקסט לפוסט:
 כמה ביסקוויטים הייתם משלמים כדי להיכנס הביתה? 🍪
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | הכול נכנס
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-29-2200-loading-game.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-29-2200-loading-game.mp4
 טקסט לפוסט:
 יש אנשים שמשחקים בזה בטלפון, ויש אנשים שעושים את זה עם פסנתר. תייגו את מי שתמיד אומר "נכנס" 📦
 

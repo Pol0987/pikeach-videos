@@ -1,7 +1,7 @@
 יום שני 22.3.2027
 
 12:30 | הדקות הקטנות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-22-1230-minute-thief.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-22-1230-minute-thief.mp4
 טקסט לפוסט:
 כמה זמן לוקח לכם באמת לצאת, מהרגע שאמרתם "טוב, אני הולך"? 🐦
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | יום אחד מוקדם מדי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-22-2000-one-day-early.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-22-2000-one-day-early.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד מגיע מוכן. רק ביום הלא נכון 🦞
 

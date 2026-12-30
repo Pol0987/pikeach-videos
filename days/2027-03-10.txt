@@ -1,7 +1,7 @@
 יום רביעי 10.3.2027
 
 12:30 | לא רצים!
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-10-1230-pool-whistle.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-10-1230-pool-whistle.mp4
 טקסט לפוסט:
 מי שומר על מי שאומר "לא רצים"? תייגו את מי שתמיד ממהר 🏊
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | מה הכפתור הזה מדליק?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-10-2000-socket-explorer.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-10-2000-socket-explorer.mp4
 טקסט לפוסט:
 בכל דירה יש מתג אחד שאף אחד לא יודע מה הוא עושה. מה התאוריה שלכם על המתג אצלכם? 💡
 

@@ -1,7 +1,7 @@
 יום ראשון 27.6.2027
 
 12:30 | להשאיר אצל השכנה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-27-1230-leave-it-next-door.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-27-1230-leave-it-next-door.mp4
 טקסט לפוסט:
 לכל בניין יש שכנה אחת שמקבלת את כל החבילות. תייגו אותה, ותגידו תודה 📦
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הכדור של המטקות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-27-2000-paddle-ball-view.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-27-2000-paddle-ball-view.mp4
 טקסט לפוסט:
 כולם מדברים על מי שמשחק מטקות. אף אחד לא שואל מה שלום הכדור. מי עוד מרגיש ככה באמצע השבוע? 🎾
 

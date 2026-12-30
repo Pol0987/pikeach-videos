@@ -1,7 +1,7 @@
 יום שבת 2.10.2027
 
 20:30 | הגודל של רגע
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-02-2030-how-big-is-a-moment.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-02-2030-how-big-is-a-moment.mp4
 טקסט לפוסט:
 רשמו כאן את ה"רק רגע" הכי ארוך ששמעתם במשמרת 🐜 הענק מבטיח לא להיעלב.
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | הכדור מתקרב לאט
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-02-2200-slowest-bowling-ball.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-02-2200-slowest-bowling-ball.mp4
 טקסט לפוסט:
 כמה פעמים בדקתם מה השעה במשמרת הכי איטית שלכם? 🎳
 

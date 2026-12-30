@@ -1,7 +1,7 @@
 יום חמישי 21.10.2027
 
 12:30 | מה יוצא מהמנהרה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-21-1230-tunnel-sleeve.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-21-1230-tunnel-sleeve.mp4
 טקסט לפוסט:
 ניחשתם פילים? יפה. ניחשתם גרביים? שקרנים 😄 כתבו מה היה יוצא מהמנהרה אצלכם בעבודה.
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מישהו גר פה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-21-2000-umbrella-sublet.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-21-2000-umbrella-sublet.mp4
 טקסט לפוסט:
 מה נפל לכם מהמטרייה בפתיחה הראשונה של העונה? אצלנו נפל דייר עם חוזה. 🦀
 

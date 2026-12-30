@@ -1,7 +1,7 @@
 יום ראשון 31.10.2027
 
 12:30 | הזמן דוחק
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-31-1230-time-is-pushing.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-31-1230-time-is-pushing.mp4
 טקסט לפוסט:
 מי שמגיע לעבודה לפני התריס, לפני השמש ולפני עצמו, מוזמן להרים יד עם טוסט. ומי אצלכם תמיד מקדים בשעה? ⏰
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | השעה שחזרה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-31-2000-the-tower-clock.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-31-2000-the-tower-clock.mp4
 טקסט לפוסט:
 בלילה האחרון השעון זז שעה אחורה. מי עבד בדיוק אז, ומי בכלל לא שם לב? ספרו בתגובות 🕑
 

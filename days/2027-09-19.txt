@@ -1,7 +1,7 @@
 יום ראשון 19.9.2027
 
 12:30 | מידה אחת לכולם
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-19-1230-one-size-shirt.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-19-1230-one-size-shirt.mp4
 טקסט לפוסט:
 הבעיה היחידה: מה עושים כשרק אחד מהחמישה צריך הפסקה. תייגו את מי שהייתם מוכנים לחלוק איתם חולצה למשמרת שלמה 👕
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | כפיל, בבקשה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-19-2000-stunt-double-please.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-19-2000-stunt-double-please.mp4
 טקסט לפוסט:
 הכפיל קופץ, צולל ומתפוצץ, אבל על קובייה אחת ברצפה אף אחד לא רוצה לדרוך. תייגו את מי שאתם קוראים לו כשצריך לפתוח צנצנת.
 

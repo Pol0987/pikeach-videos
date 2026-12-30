@@ -1,7 +1,7 @@
 יום שני 29.3.2027
 
 12:30 | הכיכר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-29-1230-roundabout.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-29-1230-roundabout.mp4
 טקסט לפוסט:
 תייגו את מי שעדיין מחפש את היציאה השלישית 🧶
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | העש בארנק
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-29-2000-moth-in-the-wallet.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-29-2000-moth-in-the-wallet.mp4
 טקסט לפוסט:
 בסוף החודש יש אצלי בארנק רק דייר אחד, והוא מבקש לדפוק לפני שפותחים 🦋 תייגו מישהו שהעש שלו כבר מזמין חברים.
 

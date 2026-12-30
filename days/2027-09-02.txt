@@ -1,7 +1,7 @@
 יום חמישי 2.9.2027
 
 12:30 | מה אמא עושה בעבודה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-02-1230-crayon-mum.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-02-1230-crayon-mum.mp4
 טקסט לפוסט:
 איך הילדים שלכם מסבירים לגננת במה אתם עובדים? כתבו לנו את ההסבר הכי מוגזם ששמעתם 🐉
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מה עשיתם בחופש?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-02-2000-chairs-up.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-02-2000-chairs-up.mp4
 טקסט לפוסט:
 היו כאלה שטסו, והיו כאלה שיודעים לסגור מסעדה שלמה בארבע דקות. תייגו את מי שעבדו כל הקיץ ועכשיו חוזרים לכיתה 🎒
 

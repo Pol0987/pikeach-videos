@@ -1,7 +1,7 @@
 יום שני 9.8.2027
 
 12:30 | חצי יום חופש
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-09-1230-half-a-day-off.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-09-1230-half-a-day-off.mp4
 טקסט לפוסט:
 חצי שלי הגיש קפה, חצי שלי שחה במעגלים, ובערב כבר לא היה קל לסגור את הרוכסן. איזה חצי אתם היום? 🏖️
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | כריש גדול מאוד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-09-2000-fish-made-shark.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-09-2000-fish-made-shark.mp4
 טקסט לפוסט:
 מתברר שגם לצד השני יש עין שמתעטשת. תייגו את הדג שתמיד בא כששורקים לו 🐟
 

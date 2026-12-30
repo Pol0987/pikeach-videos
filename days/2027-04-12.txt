@@ -1,7 +1,7 @@
 יום שני 12.4.2027
 
 12:30 | הנמנום ברכבת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-12-1230-train-seat.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-12-1230-train-seat.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד נרדם לכם על הכתף אחרי משמרת 😴
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | שעון ימין, שעון שמאל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-12-2000-two-watches.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-12-2000-two-watches.mp4
 טקסט לפוסט:
 ומה הייתם עושים אתם עם חמש דקות שאף אחד לא סופר? ⌚
 

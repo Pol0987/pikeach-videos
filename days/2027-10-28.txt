@@ -1,7 +1,7 @@
 יום חמישי 28.10.2027
 
 12:30 | אליפות אבן ונייר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-28-1230-crab-scissors.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-28-1230-crab-scissors.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד מנצח אתכם באבן, נייר ומספריים. אולי כדאי לבדוק מי באמת מסתתר שם. 🐢
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הבועה בטפט
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-28-2000-bubble-in-the-wallpaper.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-28-2000-bubble-in-the-wallpaper.mp4
 טקסט לפוסט:
 לוחצים פה, היא קופצת שם. מה הדבר הקטן שלא נתן לכם מנוח בעבודה השבוע?
 

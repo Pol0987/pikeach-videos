@@ -1,7 +1,7 @@
 יום שבת 7.8.2027
 
 20:30 | איזו שקיעה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-07-2030-four-false-sunsets.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-07-2030-four-false-sunsets.mp4
 טקסט לפוסט:
 חלמון, פקק, כדורסל. מי שסגור במטבח כל הקיץ רואה שקיעות בכל מקום 🌅 מה הדבר הכי מוזר שנראה לכם כמו חופש באמצע משמרת?
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | בין שלישי לרביעי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-07-2200-splits-at-midnight.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-07-2200-splits-at-midnight.mp4
 טקסט לפוסט:
 למי יוצא להתחיל ביום אחד ולסיים ביום אחר? ספרו כמה ימים נכנסו לכם למשמרת אחת 🌙
 

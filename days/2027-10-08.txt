@@ -1,7 +1,7 @@
 יום שישי 8.10.2027
 
 10:00 | הקיץ תקוע בצינור
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-08-1000-summer-in-the-drain.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-08-1000-summer-in-the-drain.mp4
 טקסט לפוסט:
 מה הדבר הכי מוזר ששלפתם מצינור, מארון או מתא המטען אחרי החופש? 🦩 אנחנו עוד מחכים לכפכף השני.
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | האות המשותפת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-08-1530-crossword-shared-letter.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-08-1530-crossword-shared-letter.mp4
 טקסט לפוסט:
 מי אצלכם בעבודה תמיד מוותר בשביל כולם? שלחו את זה הלאה, עם סרט אדום 🎀
 

@@ -1,7 +1,7 @@
 יום ראשון 2.5.2027
 
 12:30 | איך קוראים לו?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-02-1230-name-forgotten.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-02-1230-name-forgotten.mp4
 טקסט לפוסט:
 תייגו את מי שקורא לכם "אחי" כבר שלוש שנים, ותבדקו אם הוא יודע למה 👀
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | המכסה הנכון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-02-2000-lost-lid.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-02-2000-lost-lid.mp4
 טקסט לפוסט:
 תייגו את מי שלוקח קופסה למטבח של העבודה ומחזיר רק את המכסה 👀
 

@@ -1,7 +1,7 @@
 יום חמישי 1.4.2027
 
 12:30 | הכדור על הגג
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-01-1230-balls-on-the-roof.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-01-1230-balls-on-the-roof.mp4
 טקסט לפוסט:
 מה הכי מוזר שראיתם פעם על גג של בית ספר? 🏀
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | אחד באפריל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-01-2000-april-first.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-01-2000-april-first.mp4
 טקסט לפוסט:
 היום בודקים הכול פעמיים: את הקפה, את הדלת ואת הלקוח. תייגו את מי שגם על הודעה אמיתית יענה "חחח ברור" 🍦
 

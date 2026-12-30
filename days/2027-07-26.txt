@@ -1,7 +1,7 @@
 יום שני 26.7.2027
 
 12:30 | חולצה מהחבל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-26-1230-cardboard-shirt.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-26-1230-cardboard-shirt.mp4
 טקסט לפוסט:
 באוגוסט הכביסה לא מתייבשת, היא נאפית. ספרו לנו: מה הדבר הכי קשיח שהורדתם מהחבל? 👕
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הכול בשליטה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-26-2000-caption-holds-shelf.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-26-2000-caption-holds-shelf.mp4
 טקסט לפוסט:
 שלחו למי שאומר "הכול בשליטה" כשיש לו דלי על הראש 🪣
 

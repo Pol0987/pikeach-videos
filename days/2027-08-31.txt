@@ -1,7 +1,7 @@
 יום שלישי 31.8.2027
 
 12:30 | האורח שבא לרגע
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-31-1230-comet-visit.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-31-1230-comet-visit.mp4
 טקסט לפוסט:
 ניקינו שלושה ימים, אפינו עוגה בארבע קומות, והוא נשאר חצי שנייה. תייגו את מי שעונים "רק קפצתי להגיד שלום" 🍰
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | התיק הגדול
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-31-2000-turtle-bags.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-31-2000-turtle-bags.mp4
 טקסט לפוסט:
 יש ילדים שהולכים לכיתה א׳, ויש תיקים שלוקחים ילד לכיתה א׳. כמה ספרים לדעתכם באמת צריך ביום הראשון? 🎒
 

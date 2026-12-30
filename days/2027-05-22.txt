@@ -1,7 +1,7 @@
 יום שבת 22.5.2027
 
 20:30 | המעיל של מישהו אחר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-22-2030-someone-elses-coat.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-22-2030-someone-elses-coat.mp4
 טקסט לפוסט:
 עם מי במשמרת הייתם מתחלפים לערב אחד? תייגו 🧥
 
@@ -13,7 +13,7 @@
 ----------
 
 22:00 | לימבו בחניון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-22-2200-parking-gate.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-22-2200-parking-gate.mp4
 טקסט לפוסט:
 היונה באמצע מחמירה מדי, נכון? תייגו את מי שהיה עובר מתחת בלי לשפוך את התה 🍵
 

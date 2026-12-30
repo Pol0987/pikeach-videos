@@ -1,7 +1,7 @@
 יום שני 30.8.2027
 
 12:30 | האיש מפינת הדף
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-30-1230-flipbook-eats-the-list.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-30-1230-flipbook-eats-the-list.mp4
 טקסט לפוסט:
 לסדר, לספור, לנקות, לענות. מה המטלה שהייתם זורקים ראשונה לחור השחור? ✏️
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | אבא, איפה הקטשופ?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-30-2000-where-is-the-ketchup.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-30-2000-where-is-the-ketchup.mp4
 טקסט לפוסט:
 החופש הגדול, הטלפון השביעי מהבית, והקטשופ עומד בדיוק מול העיניים. תייגו הורה שמוצא דברים במקרר בשלט רחוק 🍅
 

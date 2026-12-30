@@ -1,7 +1,7 @@
 יום שני 22.11.2027
 
 12:30 | רוכסן ברחוב
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-22-1230-zip-in-the-street.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-22-1230-zip-in-the-street.mp4
 טקסט לפוסט:
 אף אחד לא רוצה שיפתחו עליו את הדלת באמצע הכריך. גם ענן צריך לשבת חמש דקות. מה אתם תמיד אוכלים בהפסקה? ☕
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | השלט מציע
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-22-2000-convenience-store-sign.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-22-2000-convenience-store-sign.mp4
 טקסט לפוסט:
 יש לילות שבהם גם החשמל מבין שמספיק להיום. מי אצלכם במשמרת היה מתיישב ראשון מתחת לשלט? 🌙
 

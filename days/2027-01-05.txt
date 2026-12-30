@@ -1,7 +1,7 @@
 יום שלישי 5.1.2027
 
 12:30 | להתראות! שוב שלום
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-05-1230-goodbye-hello-again.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-05-1230-goodbye-hello-again.mp4
 טקסט לפוסט:
 תייגו את מי שעובד גם בבוקר וגם בערב 👋
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הרצפה מתייבשת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-05-2000-wet-floor.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-05-2000-wet-floor.mp4
 טקסט לפוסט:
 קרה לכם? 🪣
 

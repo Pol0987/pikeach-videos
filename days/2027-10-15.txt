@@ -1,7 +1,7 @@
 יום שישי 15.10.2027
 
 10:00 | ענן אחרי חופשה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-15-1000-cloud-first-day.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-15-1000-cloud-first-day.mp4
 טקסט לפוסט:
 מה הדבר הראשון ששכחתם איך עושים ביום הראשון בחזרה? 🌧️
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | הרוח מודדת בגדים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-15-1530-wind-tries-clothes.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-15-1530-wind-tries-clothes.mp4
 טקסט לפוסט:
 ככה זה כשתולים כביסה בגג עם נוף: אף אחד לא מסתכל, ומישהו כבר רוקד עם השמלה. תייגו את מי שתמיד שוכח את הכביסה בחוץ 👒
 

@@ -1,7 +1,7 @@
 יום רביעי 30.6.2027
 
 12:30 | הצד הזה למעלה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-30-1230-this-side-up.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-30-1230-this-side-up.mp4
 טקסט לפוסט:
 קיבלתם קרטון עם חץ שמצביע הצידה. מה עושים? תייגו את מי שהיה מסובב את המחסן 📦
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הודעה אוטומטית
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-30-2000-out-of-office.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-30-2000-out-of-office.mp4
 טקסט לפוסט:
 מה הדבר הכי "דחוף" שקיבלתם באמצע החופשה? כתבו לנו, המשרת כבר ינסח תשובה 🏖️
 

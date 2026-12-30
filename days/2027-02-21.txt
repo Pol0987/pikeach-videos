@@ -1,7 +1,7 @@
 יום ראשון 21.2.2027
 
 12:30 | מי אחרון?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-21-1230-whos-last.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-21-1230-whos-last.mp4
 טקסט לפוסט:
 השאלה היחידה שאין לה תשובה בשום חדר המתנה. תייגו את מי שתמיד אומר "אני רק שאלה" 🙋
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | פורים קטן
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-21-2000-purim-katan.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-21-2000-purim-katan.mp4
 טקסט לפוסט:
 כתר קטן, רעשן קטן, אוזן המן בגודל של פירור. מי אצלכם בעבודה חוגג גם את פורים קטן? תייגו אותם 🐜
 

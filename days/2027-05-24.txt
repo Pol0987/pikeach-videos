@@ -1,7 +1,7 @@
 יום שני 24.5.2027
 
 12:30 | 5,000 חלקים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-24-1230-five-thousand-pieces.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-24-1230-five-thousand-pieces.mp4
 טקסט לפוסט:
 כמה זמן לדעתכם הוא עמד שם? תייגו את מי שחייבים לסיים מה שהתחילו 🧩
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | העשן אוהב אותי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-24-2000-smoke-likes-me.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-24-2000-smoke-likes-me.mp4
 טקסט לפוסט:
 בכל מדורה יש אחד שהעשן בחר בו. תייגו אותו, הוא בטח עוד משתעל 🔥
 

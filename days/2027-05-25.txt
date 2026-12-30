@@ -1,7 +1,7 @@
 יום שלישי 25.5.2027
 
 12:30 | טוב עד חצות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-25-1230-valid-until-midnight.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-25-1230-valid-until-midnight.mp4
 טקסט לפוסט:
 נשארו לכם ארבע שעות עד חצות. מה הדבר הראשון ברשימה? 🎢
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | חיוך של שירות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-25-2000-headset-tangle.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-25-2000-headset-tangle.mp4
 טקסט לפוסט:
 איזה חיוך יש לכם בשיחה הראשונה, ואיזה בשיחה הארבעים? 🐶
 

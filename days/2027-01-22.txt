@@ -1,7 +1,7 @@
 יום שישי 22.1.2027
 
 10:00 | יום הולדת לאילן
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-22-1000-tree-chair.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-22-1000-tree-chair.mp4
 טקסט לפוסט:
 ארבעים שנה הוא עומד באותו מקום, ואף אחד לא חשב להביא לו כיסא. תייגו את מי שעומד כל המשמרת וצריך גיגית לרגליים 🌸
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | קופה 4 נפתחת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-22-1530-till-sprint.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-22-1530-till-sprint.mp4
 טקסט לפוסט:
 ברגע שנפתחת עוד קופה ביום שישי, כל הסופר על קו הזינוק. מי אצלכם תמיד מגיע ראשון? תייגו 🍋
 

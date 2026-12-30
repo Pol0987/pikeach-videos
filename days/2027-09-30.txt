@@ -1,7 +1,7 @@
 יום חמישי 30.9.2027
 
 12:30 | הכתובית שמצילה מלצרים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-30-1230-silent-film-card.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-30-1230-silent-film-card.mp4
 טקסט לפוסט:
 תייגו מלצר או מלצרית שהיו שמחים לכתובית כזאת, ארוכה במיוחד.
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | ארבע להבות, תשעה סירים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-30-2000-musical-pots.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-30-2000-musical-pots.mp4
 טקסט לפוסט:
 ערב חג, ארבע להבות, ותשעה סירים שכל אחד מהם בטוח שהוא הראשון בתור. איזה סיר אצלכם תמיד תופס את הלהבה הגדולה? 🍲
 

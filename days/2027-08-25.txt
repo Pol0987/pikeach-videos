@@ -1,7 +1,7 @@
 יום רביעי 25.8.2027
 
 12:30 | האותיות הקטנות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-25-1230-fine-print-village.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-25-1230-fine-print-village.mp4
 טקסט לפוסט:
 מתברר שיש שם שכונה שלמה, והשכנים מלמעלה רועשים. מתי בפעם האחרונה קראתם שורה קטנה עד הסוף? 🔍
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | תשעים אחוז לחות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-25-2000-humidity-swim.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-25-2000-humidity-swim.mp4
 טקסט לפוסט:
 באוגוסט לא הולכים לעבודה, חותרים אליה. באיזה סגנון אתם מגיעים, חזה, גב או כלבלב? 🐟
 

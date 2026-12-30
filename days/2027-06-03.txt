@@ -1,7 +1,7 @@
 יום חמישי 3.6.2027
 
 12:30 | דו־קרב סורקים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-03-1230-scanner-sword.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-03-1230-scanner-sword.mp4
 טקסט לפוסט:
 מי בצוות שלכם הכי מסוכן עם סורק ביד? תייגו 🔦
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | בקשה קטנה לדיג'יי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-03-2000-dj-request.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-03-2000-dj-request.mp4
 טקסט לפוסט:
 "משהו קצבי, אבל שקט." תייגו דיג'יי, ותוסיפו את הבקשה הכי מוזרה ששמעתם 🎧
 

@@ -1,7 +1,7 @@
 יום שני 6.12.2027
 
 12:30 | המשמרת של הפנסים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-06-1230-lamps-start-early.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-06-1230-lamps-start-early.mp4
 טקסט לפוסט:
 ארבעים פנסים הגיעו בזמן, רק לא למקום הנכון. ואתם, כבר יצאתם פעם מהעבודה וגיליתם שהשמש הלכה לפניכם? 🌙
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הצביטה עוד בדרך
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-06-2000-ouch-takes-time.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-06-2000-ouch-takes-time.mp4
 טקסט לפוסט:
 היה לכם פעם משהו שקרה בתחילת החודש והבנתם אותו רק בסוף? ספרו כמה זמן לקח להודעה להגיע 🦕
 

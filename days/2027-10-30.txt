@@ -1,7 +1,7 @@
 יום שבת 30.10.2027
 
 20:30 | הזרקור מטייל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-30-2030-wandering-spotlight.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-30-2030-wandering-spotlight.mp4
 טקסט לפוסט:
 מי שמדליק לכולם את האור ראוי למחיאות כפיים, רק בשקט, הוא נרדם. תייגו את האנשים שאתם אף פעם לא רואים על הבמה 🌹
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | שוב אחת בלילה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-30-2200-same-hour-twice.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-30-2200-same-hour-twice.mp4
 טקסט לפוסט:
 גם אצלכם יש מישהו שזוכר מה קורה בדיוק דקה לפני שזה קורה? תייגו את החתול של המשמרת 🐈
 

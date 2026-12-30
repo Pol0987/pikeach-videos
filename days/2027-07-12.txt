@@ -1,7 +1,7 @@
 יום שני 12.7.2027
 
 12:30 | מפה באוויר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-12-1230-picnic-parachute.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-12-1230-picnic-parachute.mp4
 טקסט לפוסט:
 סבתא לא הבינה מה כל הרעש. תייגו את מי שתמיד מביא לפיקניק יותר מדי כיסאות 🧺
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | שני מגדלים מתכתבים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-12-2000-towers-text.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-12-2000-towers-text.mp4
 טקסט לפוסט:
 החלונות דולקים, הרחוב ישן, ורק אתם יודעים מי עוד ער בקומה 7. תייגו את מי שעונה לכם בהודעות באמצע משמרת הערב 🌙
 

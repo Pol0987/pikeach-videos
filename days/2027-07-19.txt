@@ -1,7 +1,7 @@
 יום שני 19.7.2027
 
 12:30 | משאלה במזרקה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-19-1230-wish-coins.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-19-1230-wish-coins.mp4
 טקסט לפוסט:
 כולם זורקים מטבע וממשיכים ללכת. מה אתם הייתם מבקשים, בכנות? כתבו לנו את המשאלה 🪙
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הדובה בשמיים זזה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-19-2000-bear-in-the-stars.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-19-2000-bear-in-the-stars.mp4
 טקסט לפוסט:
 כל פעם שמביאים עד, הכול עומד במקום. תייגו את מי שלא האמין לכם גם כשצדקתם.
 

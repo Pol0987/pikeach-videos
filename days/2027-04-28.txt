@@ -1,7 +1,7 @@
 יום רביעי 28.4.2027
 
 12:30 | המלון של השעות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-28-1230-hour-hotel.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-28-1230-hour-hotel.mp4
 טקסט לפוסט:
 איזו שעה אתם? 03:00 עם השמיכה, 08:00 עם הקפה, או 17:59 שכבר ליד המעלית? 🛎️
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | שאלות אצל השיניים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-28-2000-dentist-questions.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-28-2000-dentist-questions.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד שואלים שאלות בדיוק כשהפה פתוח 🦷
 

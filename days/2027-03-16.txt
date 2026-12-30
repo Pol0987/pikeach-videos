@@ -1,7 +1,7 @@
 יום שלישי 16.3.2027
 
 12:30 | 47 לשוניות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-16-1230-brain-tabs.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-16-1230-brain-tabs.mp4
 טקסט לפוסט:
 איזו לשונית נפתחת אצלכם ב־02:47? אצלנו זו הברכיים של הפינגווין 🐧
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | ברבור ממגבת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-16-2000-hotel-towel.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-16-2000-hotel-towel.mp4
 טקסט לפוסט:
 מה הדבר הכי מוזר שאורחים ביקשו מכם? תייגו את מי שמקפל אצלכם הכי יפה 🦢
 

@@ -1,7 +1,7 @@
 יום שבת 17.7.2027
 
 20:30 | אוטובוס בין שתי אצבעות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-17-2030-pinch-the-bus.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-17-2030-pinch-the-bus.mp4
 טקסט לפוסט:
 הדרך הכי מהירה לקצר את ההמתנה בתחנה: לעצום עין אחת. מה הדבר הכי משונה שעשיתם בזמן שחיכיתם לאוטובוס מהעבודה? 🚌
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | מחזירים ציוד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-17-2200-last-day-returns.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-17-2200-last-day-returns.mp4
 טקסט לפוסט:
 ומה אתם הייתם מחזירים ביום האחרון, חוץ מהעט שאף פעם לא היה שלכם? כתבו לנו 👇
 

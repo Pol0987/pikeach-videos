@@ -1,7 +1,7 @@
 יום שבת 26.6.2027
 
 20:30 | שיחת מעלית
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-26-2030-elevator-talk.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-26-2030-elevator-talk.mp4
 טקסט לפוסט:
 שתי קומות, שלוש מילים ודג אחד. מה המשפט שאתם שולפים כשנתקעים עם מישהו במעלית? 🐟
 
@@ -13,7 +13,7 @@
 ----------
 
 22:00 | הבאתי את הבעלים שלי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-26-2200-brought-my-owner.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-26-2200-brought-my-owner.mp4
 טקסט לפוסט:
 אם הכלב שלכם היה ממלא עליכם טופס, מה הוא היה כותב? 🐶
 

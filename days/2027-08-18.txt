@@ -1,7 +1,7 @@
 יום רביעי 18.8.2027
 
 12:30 | בניין על קצות האצבעות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-18-1230-building-on-tiptoe.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-18-1230-building-on-tiptoe.mp4
 טקסט לפוסט:
 כל השכנים התגייסו לשקט, כולל התוכי. רק אחד לא קיבל את הפתק ⏰
 תייגו מישהו שישן עכשיו אחרי משמרת לילה, שיראה את זה כשיקום.
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | עדיין במצב קייטנה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-18-2000-counsellor-comes-home.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-18-2000-counsellor-comes-home.mp4
 טקסט לפוסט:
 סוף היום, הנצנצים עוד בשיער, והפה ממשיך לבד: "מי צריך לשירותים?". תייגו מדריכה או סייע שכבר סידרו את התור בסופר בזוגות 🙋
 

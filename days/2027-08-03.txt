@@ -1,7 +1,7 @@
 יום שלישי 3.8.2027
 
 12:30 | הצוללן שלא שוקע
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-03-1230-diver-in-the-dead-sea.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-03-1230-diver-in-the-dead-sea.mp4
 טקסט לפוסט:
 חגורת משקולות, עוגן, פסנתר עם מנורה. מה עוד הייתם זורקים לו? תייגו חבר שלא מוותר גם כשהמים מגיעים לו לקרסול 🤿
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | רק בוחרים יוגורט
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-03-2000-fridge-admirers.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-03-2000-fridge-admirers.mp4
 טקסט לפוסט:
 כמה דקות עומדים אצלכם מול המקרר באוגוסט לפני שנזכרים מה באתם לקחת? כתבו מספר, אנחנו לא שופטים 🥵
 

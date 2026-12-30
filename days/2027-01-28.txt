@@ -1,7 +1,7 @@
 יום חמישי 28.1.2027
 
 12:30 | הפיצה קודם
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-28-1230-pizza-first.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-28-1230-pizza-first.mp4
 טקסט לפוסט:
 היא עם מעיל, קסדה ובקבוק חם. השליח עם דג על הראש. תייגו מישהו שיוצא למשמרת גם בסופה 🍕
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | 99 מפתחות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-28-2000-ninety-nine-keys.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-28-2000-ninety-nine-keys.mp4
 טקסט לפוסט:
 תייגו את מי שיושב בפנים, שותה תה ושומע הכול 🔑
 

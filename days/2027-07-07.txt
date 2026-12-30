@@ -1,7 +1,7 @@
 יום רביעי 7.7.2027
 
 12:30 | תירס באוגוסט
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-07-1230-corn-in-august.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-07-1230-corn-in-august.mp4
 טקסט לפוסט:
 המשמרת הראשונה בהיסטוריה שנגמרה מוכנה לסרט 🍿 תייגו מישהו שעבד השנה בשמש.
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | עז לניקוי השטח
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-07-2000-goat-eats-the-caption.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-07-2000-goat-eats-the-caption.mp4
 טקסט לפוסט:
 העז קיבלה עבודה אחת: לאכול קוצים. תייגו את מי שגם נשלח לעשות דבר אחד וחזר בלי הכובע של הבוס.
 

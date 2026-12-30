@@ -1,7 +1,7 @@
 יום שבת 18.9.2027
 
 20:30 | השכן מלמטה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-18-2030-monster-downstairs.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-18-2030-monster-downstairs.mp4
 טקסט לפוסט:
 חשבתם שמתחת למיטה גר משהו מפחיד? גר שם מישהו שצריך לישון, וחבל שלא שמר על זה גם בעצמו. תייגו את השכנים שלכם 🧦
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | העמודה של חמישי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-18-2200-bars-share-thursday.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-18-2200-bars-share-thursday.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד מוכן לקחת מכם פרוסה מיום חמישי 🍰
 

@@ -1,7 +1,7 @@
 יום רביעי 17.3.2027
 
 12:30 | הדבורים ביקשו פגישה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-17-1230-beekeeper.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-17-1230-beekeeper.mp4
 טקסט לפוסט:
 הפסקה של פרח אחד ביום. מי אצלכם היה נשלח להיות הדובר? תייגו 🐝
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מספר 47
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-17-2000-order-47.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-17-2000-order-47.mp4
 טקסט לפוסט:
 45, 46, 48. כל אחד היה פעם 47. תייגו מישהו שעוד מחכה להזמנה שלו 🍔
 

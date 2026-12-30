@@ -1,7 +1,7 @@
 יום ראשון 10.1.2027
 
 12:30 | בדיקת ראייה לתלוש
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-10-1230-payslip-eye-test.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-10-1230-payslip-eye-test.mp4
 טקסט לפוסט:
 עד איזו שורה הגעתם בלי משקפיים? תייגו את מי שעצר בברוטו 👓
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | המילה האסורה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-10-2000-the-quiet-word.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-10-2000-the-quiet-word.mp4
 טקסט לפוסט:
 יש מילה אחת שלא אומרים במשמרת לילה. תייגו את מי שאמר אותה בכל זאת 🤫
 

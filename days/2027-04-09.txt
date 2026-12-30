@@ -1,7 +1,7 @@
 יום שישי 9.4.2027
 
 10:00 | קיצור דרך
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-09-1000-the-shortcut.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-09-1000-the-shortcut.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד מכיר קיצור דרך. ואם הוא עוד לא הגיע, שיביא איתו גמל 🐪
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | שמונה ידיים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-09-1530-aquarium-diver.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-09-1530-aquarium-diver.mp4
 טקסט לפוסט:
 כמה ידיים הייתם רוצים במשמרת? ומי בצוות שלכם התמנון? 🐙
 

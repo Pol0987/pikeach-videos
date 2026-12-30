@@ -1,7 +1,7 @@
 יום ראשון 20.6.2027
 
 12:30 | המורה המחליף
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-20-1230-substitute.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-20-1230-substitute.mp4
 טקסט לפוסט:
 שלושים ילדים, שם אחד, ואף אחד לא מצמץ. תייגו מישהו שענה פעם למורה מחליף בשם של חבר 🐟
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מי יוצא ראשון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-20-2000-last-bell.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-20-2000-last-bell.mp4
 טקסט לפוסט:
 הצלצול של סוף השנה הוא מקצה ריצה, ולא תמיד התלמידים זוכים. תייגו מורה או סייעת שכבר עם קרם הגנה על האף 🏖️
 

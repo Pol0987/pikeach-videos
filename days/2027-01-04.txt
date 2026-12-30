@@ -1,7 +1,7 @@
 יום שני 4.1.2027
 
 12:30 | נגמרו האצבעות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-04-1230-out-of-fingers.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-04-1230-out-of-fingers.mp4
 טקסט לפוסט:
 גם אתם סופרים שעות על האצבעות? 🖐️
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | דקה לסגירה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-04-2000-minute-to-closing.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-04-2000-minute-to-closing.mp4
 טקסט לפוסט:
 "רק שאלה קטנה!" כמה פעמים שמעתם את זה דקה לפני הסגירה? 🦜
 

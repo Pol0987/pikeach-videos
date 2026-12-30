@@ -1,7 +1,7 @@
 יום שני 18.10.2027
 
 12:30 | הפאה שאוכלת גזר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-18-1230-wigs-and-guinea-pigs.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-18-1230-wigs-and-guinea-pigs.mp4
 טקסט לפוסט:
 היא יצאה מהחנות עם התסרוקת הכי מחמיאה בעיר, ורק התסרוקת יודעת כמה גזר זה עלה. תייגו חברה שמחליפה תספורת כל שבוע 🥕
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | שולחן אחד, ארבע שעות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-18-2000-four-skies-dinner.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-18-2000-four-skies-dinner.mp4
 טקסט לפוסט:
 בכל בית יש מישהו שאוכל ארוחת בוקר בזמן שמישהו אחר כבר חולם. מי אצלכם יושב ב־02:00? 🧂
 

@@ -1,7 +1,7 @@
 יום שלישי 19.10.2027
 
 12:30 | שישה מכל דבר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-19-1230-six-of-everything.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-19-1230-six-of-everything.mp4
 טקסט לפוסט:
 במטבח שלכם מישהו תמיד מתעטש חצי פעימה אחרי כולם? תייגו אותו כאן, ותגידו לנו מי מהם אכל את הכריך האחרון 🥪
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הפינה הסודית
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-19-2000-nobody-knows-this-place.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-19-2000-nobody-knows-this-place.mp4
 טקסט לפוסט:
 יש לכם מקום שקט בטבע שאתם לא מגלים לאף אחד? אל תכתבו אותו כאן, גם האנפה קוראת תגובות 🤫
 

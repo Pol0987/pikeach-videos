@@ -1,7 +1,7 @@
 יום חמישי 21.1.2027
 
 12:30 | עוד דבר קטן
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-21-1230-tray-tower.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-21-1230-tray-tower.mp4
 טקסט לפוסט:
 הכול הגיע לשולחן, חוץ מכפית אחת. סבא לא סולח 🥄 תייגו את מי שתמיד מבקש "רק עוד משהו קטן".
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מי שם?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-21-2000-ghost-night.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-21-2000-ghost-night.mp4
 טקסט לפוסט:
 תייגו את מי שהייתם קופצים לו לידיים כשהדלת חורקת בשלוש בלילה 👻
 

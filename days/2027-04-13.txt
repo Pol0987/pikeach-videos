@@ -1,7 +1,7 @@
 יום שלישי 13.4.2027
 
 12:30 | כמה זה עולה?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-13-1230-price-tag-hunt.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-13-1230-price-tag-hunt.mp4
 טקסט לפוסט:
 מי הכי רחוק שהלך כדי לבדוק מחיר? תייגו את מי שתמיד בוחר את המוצר היחיד בלי מדבקה 🌵
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | לכבות ולהדליק
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-13-2000-restart-it.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-13-2000-restart-it.mp4
 טקסט לפוסט:
 ועל מה הייתם מנסים את זה קודם? תייגו את מי שעונה ככה לכל תקלה בעולם 🔌
 

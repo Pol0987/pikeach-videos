@@ -1,7 +1,7 @@
 יום חמישי 4.2.2027
 
 12:30 | העגלה עם הגלגל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-04-1230-cart-with-a-wheel.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-04-1230-cart-with-a-wheel.mp4
 טקסט לפוסט:
 בכל סופר יש אחת כזאת, ותמיד אנחנו מקבלים אותה. תייגו את מי שתמיד יוצא עם העגלה שמושכת הצידה 🛒
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | השעה התשיעית
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-04-2000-overtime-twins.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-04-2000-overtime-twins.mp4
 טקסט לפוסט:
 כולם מסתכלים על הגלימה, אף אחד לא שואל איך היא ישנה. תייגו את מי שתמיד נשאר לעוד שעה 🦸
 

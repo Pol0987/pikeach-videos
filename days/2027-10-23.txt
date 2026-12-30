@@ -1,7 +1,7 @@
 יום שבת 23.10.2027
 
 20:30 | מתחתית הקפה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-23-2030-bottom-of-the-pot.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-23-2030-bottom-of-the-pot.mp4
 טקסט לפוסט:
 תייגו את מי שמוזג לעצמו כוס קטנה ומשאיר לכולם קנקן ריק ☕
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | העגור הכי גבוה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-23-2200-crane-and-cranes.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-23-2200-crane-and-cranes.mp4
 טקסט לפוסט:
 הם עפים אלפי קילומטרים כל סתיו, ורק עכשיו מצאו את בן הדוד שעובד בבניין. תייגו את מי שיושב למעלה ורואה את כל העיר 🏗️
 

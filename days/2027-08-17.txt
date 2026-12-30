@@ -1,7 +1,7 @@
 יום שלישי 17.8.2027
 
 12:30 | מה קורה מתחת לקרחון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-17-1230-iceberg-on-pedals.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-17-1230-iceberg-on-pedals.mp4
 טקסט לפוסט:
 כולם מחמיאים לקרחון, ואף אחד לא שואל מי מדווש. תייגו את כלב הים של הצוות שלכם 🦭
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | שתילי שמשיות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-17-2000-umbrella-seedlings.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-17-2000-umbrella-seedlings.mp4
 טקסט לפוסט:
 קצת מים, קצת שירה, ולא מגזימים עם הדשן. מה הדבר שהכי השקעתם בו בעבודה ויצא גדול מדי? 🌱
 

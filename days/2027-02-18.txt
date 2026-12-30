@@ -1,7 +1,7 @@
 יום חמישי 18.2.2027
 
 12:30 | התפוז שלמעלה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-18-1230-orange-picker.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-18-1230-orange-picker.mp4
 טקסט לפוסט:
 הוא לא רצה ללכת הביתה, הוא רצה תשומת לב. תייגו את מי שתמיד אומר "עוד אחד וסיימנו" 🍊
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | נשמח לדירוג
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-18-2000-survey-stars.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-18-2000-survey-stars.mp4
 טקסט לפוסט:
 חמישה כוכבים מתאמנים כל הלילה, ודווקא הכוכב שישן לקח את הכתר. תייגו מישהו שעובד בשירות וכבר קיבל כוכב אחד עם "מצוין!!!" ⭐
 

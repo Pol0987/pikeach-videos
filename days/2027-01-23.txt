@@ -1,7 +1,7 @@
 יום שבת 23.1.2027
 
 18:30 | מבצע שנת צהריים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-23-1830-nap-heist.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-23-1830-nap-heist.mp4
 טקסט לפוסט:
 עשרה ילדים ישנים, ברווז אחד על הרצפה וכוס קפה אחת שמחכה בחוץ. תייגו את מי שעוד לא סיים כוס קפה חמה בגן ☕
 
@@ -12,7 +12,7 @@
 ----------
 
 21:00 | אל תיגעו במוצג
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-23-2100-museum-guard.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-23-2100-museum-guard.mp4
 טקסט לפוסט:
 תייגו מישהו שעומד משמרת שלמה, ואף אחד לא יודע כמה זה מגרד 🗿
 

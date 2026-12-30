@@ -1,7 +1,7 @@
 יום חמישי 17.6.2027
 
 12:30 | המסך
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-17-1230-theater-curtain.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-17-1230-theater-curtain.mp4
 טקסט לפוסט:
 תייגו מישהו שמחזיק את כל ההצגה, ואף אחד לא רואה 🎭
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | השולחן 14
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-17-2000-extra-guest.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-17-2000-extra-guest.mp4
 טקסט לפוסט:
 תייגו מישהו שמוריד צלחות מהשולחן גם כשהוא האורח 🍽️
 

@@ -1,7 +1,7 @@
 יום שלישי 18.5.2027
 
 12:30 | נא לא להפריע
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-18-1230-do-not-disturb.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-18-1230-do-not-disturb.mp4
 טקסט לפוסט:
 איזה שלט הייתם תולים על הדלת בהפסקה? כתבו לנו 🚪
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הבוקר הפרטי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-18-2000-private-morning.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-18-2000-private-morning.mp4
 טקסט לפוסט:
 באיזו שעה הבוקר שלכם מתחיל? תכתבו שעה בלי הסבר 🌙
 

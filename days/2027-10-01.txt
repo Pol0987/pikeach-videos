@@ -1,7 +1,7 @@
 יום שישי 1.10.2027
 
 10:00 | משחק הזיכרון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-01-1000-memory-card-hunt.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-01-1000-memory-card-hunt.mp4
 טקסט לפוסט:
 מצאתם מגף, מטרייה וחתול, אבל לא את שעת הסיום של יום שלישי? תייגו את מי שתמיד שואל בקבוצה "מתי סיימנו אתמול?" 🃏
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | לא אוכלים לבד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-01-1530-booth-goes-up.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-01-1530-booth-goes-up.mp4
 טקסט לפוסט:
 ספרנו שמונה עשר סלים, והשומר עדיין שואל אם יש לחם. תייגו את מי שעובד בערב החג ושמרו לו צלחת 🍯
 

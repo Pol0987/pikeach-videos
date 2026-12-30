@@ -1,7 +1,7 @@
 יום ראשון 30.5.2027
 
 12:30 | דחפו
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-30-1230-employee-door.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-30-1230-employee-door.mp4
 טקסט לפוסט:
 כל עבודה מתחילה בדלת אחת שמנצחת את כולם. דחוף או משוך, מה תמיד יוצא לכם הפוך? 🚪
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | השולחן המתנדנד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-30-2000-table-wobble.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-30-2000-table-wobble.mp4
 טקסט לפוסט:
 בכל בית קפה יש שולחן כזה, ותמיד יש מישהו עם מפית מקופלת וביטחון של מהנדס. מה הכי מוזר ששמתם מתחת לרגל של שולחן? ☕
 

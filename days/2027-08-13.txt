@@ -1,7 +1,7 @@
 יום שישי 13.8.2027
 
 10:00 | נוף לים, לחות כלולה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-13-1000-hermit-crab-agent.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-13-1000-hermit-crab-agent.mp4
 טקסט לפוסט:
 המשפחה מחפשת משהו קטן. השכן מצא משהו עם מרפסת, ועם מציל 🦀
 ספרו לנו על הדירה הכי מוזרה שהציעו לכם.
@@ -14,7 +14,7 @@
 ----------
 
 15:30 | שבוע על החבל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-13-1530-week-on-the-line.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-13-1530-week-on-the-line.mp4
 טקסט לפוסט:
 באיזה יום החולצה שלכם מתחילה להיראות כמו יום רביעי? תכתבו את האות, בלי לפרט על הכתם ☕
 

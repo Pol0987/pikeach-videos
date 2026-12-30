@@ -1,7 +1,7 @@
 יום שבת 9.10.2027
 
 20:30 | תקועים בעמוד 12
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-09-2030-stuck-on-page-twelve.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-09-2030-stuck-on-page-twelve.mp4
 טקסט לפוסט:
 יש לכם ספר ליד המיטה שמחכה לכם מאז הקיץ? תדעו שיש שם דרקון שכבר יודע להכין תה. באיזה עמוד אתם תקועים? 📖
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | שנת 3027
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-09-2200-payslip-in-3027.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-09-2200-payslip-in-3027.mp4
 טקסט לפוסט:
 עוד אלף שנה מישהו ימצא את התלוש שלכם ויבנה סביבו מקדש. מה הדבר הכי מוזר שארכיאולוג היה חושב על התלוש שלכם? 🏺
 

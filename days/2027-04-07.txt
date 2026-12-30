@@ -1,7 +1,7 @@
 יום רביעי 7.4.2027
 
 12:30 | הדלת לא רואה אותי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-07-1230-door-cant-see-me.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-07-1230-door-cant-see-me.mp4
 טקסט לפוסט:
 יונה? בבקשה. עלה? ברוך הבא. אתם, עם זנב של טווס? לא מכירה.
 תייגו את מי שתמיד עומדים מול הדלת ומנופפים 🦚
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | הקבוצה של העבודה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-07-2000-group-chat-thumb.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-07-2000-group-chat-thumb.mp4
 טקסט לפוסט:
 שלושה ימים של "מישהו כותב", ובסוף זה.
 מי אתם בקבוצה: ה"בוקר טוב", ההודעה הקולית או ה"?" 😅

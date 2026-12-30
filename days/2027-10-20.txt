@@ -1,7 +1,7 @@
 יום רביעי 20.10.2027
 
 12:30 | לתפוס תנומה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-20-1230-nap-net.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-20-1230-nap-net.mp4
 טקסט לפוסט:
 חצי שעה הפסקה, מתוכן עשרים וחמש דקות ציד. תייגו את מי שנרדם בכל תנוחה 😴
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | פירור בשמיים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-20-2000-crumb-among-the-stars.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-20-2000-crumb-among-the-stars.mp4
 טקסט לפוסט:
 מדע מדויק: כל גלקסיה היא בעצם אגודל של מישהו שאכל ביסקוויט 🍪 תייגו את מי שתמיד אוכל מעל המקלדת.
 

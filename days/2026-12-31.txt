@@ -1,7 +1,7 @@
 יום חמישי 31.12.2026
 
 12:30 | הסנדוויץ' שמחכה להפסקה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2026-12-31-1230-sandwich-break.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2026-12-31-1230-sandwich-break.mp4
 טקסט לפוסט:
 גם לכם יש סנדוויץ' שמחכה במקרר של העובדים? 🥪
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הפיהוק שעובר בעיר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2026-12-31-2000-yawn-across-the-city.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2026-12-31-2000-yawn-across-the-city.mp4
 טקסט לפוסט:
 נראה אתכם לא מפהקים עד הסוף 🥱 תייגו מישהו שעושה לילות.
 

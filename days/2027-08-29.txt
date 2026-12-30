@@ -1,7 +1,7 @@
 יום ראשון 29.8.2027
 
 12:30 | איזה חמוד!
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-29-1230-stroller-guest.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-29-1230-stroller-guest.mp4
 טקסט לפוסט:
 יולי אוגוסט, וכל אחד יוצא מהסופר עם אחד כזה ביד 🍉 תייגו מישהו שדופק על שלושה אבטיחים לפני שהוא בוחר.
 
@@ -14,7 +14,7 @@
 ----------
 
 20:00 | דף הניסיונות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-29-2000-the-scribble-pad.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-29-2000-the-scribble-pad.mp4
 טקסט לפוסט:
 כל דף ניסיונות בחנות מתחיל בעיגול ירוק אחד. מה אתם תמיד מקשקשים כשאתם בודקים עט? ✏️
 

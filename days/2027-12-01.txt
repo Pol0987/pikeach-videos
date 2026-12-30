@@ -1,7 +1,7 @@
 יום רביעי 1.12.2027
 
 12:30 | הכול באוויר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-01-1230-juggling-everything.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-01-1230-juggling-everything.mp4
 טקסט לפוסט:
 כובע, סיר, בקבוק, כלב, שיעורי בית ואופניים. ורק הכרית הבינה מה באמת צריך. מה הדבר הכי מוזר שעף אצלכם בבית אחרי העבודה? 🤹
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | שלג בעיר!
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-01-2000-sugar-snow.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-01-2000-sugar-snow.mp4
 טקסט לפוסט:
 כשהסופגניות מגיעות לפני החורף, זה מה שקורה לתחזית. תייגו את מי שכבר אכל השנה את הראשונה, ולא מתבייש 🍩
 

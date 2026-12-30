@@ -1,7 +1,7 @@
 יום חמישי 24.6.2027
 
 12:30 | הבינגו
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-24-1230-bingo-night.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-24-1230-bingo-night.mp4
 טקסט לפוסט:
 מי שעבד ערב אחד בבית אבות יודע: מול ערב בינגו, גמר גביע זה חימום. תייגו את מי שתמיד בטוח שחסר לו רק אחד 🐈
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הצד הקר של הכרית
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-24-2000-cold-side-of-the-pillow.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-24-2000-cold-side-of-the-pillow.mp4
 טקסט לפוסט:
 יש משמרת בבוקר, השעה שלוש ושתים עשרה, והכרית כבר בסיבוב השישי. כמה פעמים אתם הופכים אותה בלילה חם? ❄️
 

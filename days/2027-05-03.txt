@@ -1,7 +1,7 @@
 יום שני 3.5.2027
 
 12:30 | אתם על שקט
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-03-1230-mute-button.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-03-1230-mute-button.mp4
 טקסט לפוסט:
 כמה דקות דיברתם פעם לפני שמישהו סימן לכם על האוזן? תכתבו לנו, אנחנו שומעים 🎤
 

@@ -1,7 +1,7 @@
 יום שישי 3.9.2027
 
 10:00 | השיח המתגלגל בכוננות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-03-1000-tumbleweed-on-call.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-03-1000-tumbleweed-on-call.mp4
 טקסט לפוסט:
 יש מי שמוקפץ לתקלה במים, ויש מי שמוקפץ כל פעם שמישהו שואל ״הבנתם?״ 😶 למי מהחברים שלכם הוא היה מגיע הכי הרבה?
 
@@ -14,7 +14,7 @@
 ----------
 
 15:30 | הכריך לוקח פיקוד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-03-1530-sandwich-takes-the-remote.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-03-1530-sandwich-takes-the-remote.mp4
 טקסט לפוסט:
 הפסקה קצרה, כריך אחד, ואצבע תקועה על הרצה אחורה. מה הייתם אוכלים שוב ושוב אם היה לכם שלט כזה? 🥪
 

@@ -1,7 +1,7 @@
 יום שישי 1.1.2027
 
 10:00 | מצאו שלושה הבדלים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-01-1000-three-differences.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-01-1000-three-differences.mp4
 טקסט לפוסט:
 מצאתם את השלישי בלי לחכות לסוף? 👀
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | השמש מסיימת משמרת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-01-1530-sun-clocks-out.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-01-1530-sun-clocks-out.mp4
 טקסט לפוסט:
 השמש כבר בדרך הביתה. מי עדיין במשמרת? 🌅
 

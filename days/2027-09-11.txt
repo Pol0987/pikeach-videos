@@ -1,7 +1,7 @@
 יום שבת 11.9.2027
 
 20:30 | קלאס של שעות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-11-2030-hopscotch-hours.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-11-2030-hopscotch-hours.mp4
 טקסט לפוסט:
 היום אמור היה להיגמר במשבצת שמונה. מי אצלכם תמיד מצייר עוד אחת? תייגו 🖍️
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | על קצה הלשון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-11-2200-word-on-the-board.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-11-2200-word-on-the-board.mp4
 טקסט לפוסט:
 זה תמיד מגיע בשלוש בלילה, ואף פעם לא כשצריך. כתבו לנו את המילה האחרונה שברחה לכם 🏊
 

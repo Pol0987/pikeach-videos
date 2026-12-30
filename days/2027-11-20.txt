@@ -1,7 +1,7 @@
 יום שבת 20.11.2027
 
 18:30 | היום יהיה גמש
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-20-1830-bendy-forecast.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-20-1830-bendy-forecast.mp4
 טקסט לפוסט:
 תחזית לשעות הקרובות: מגשים מקומיים, בעיקר ליד המלצר. איזו טעות הקלדה שלכם שינתה את כל היום? ☔
 
@@ -12,7 +12,7 @@
 ----------
 
 21:00 | צל עם תיאבון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-20-2100-shadow-crocodile.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-20-2100-shadow-crocodile.mp4
 טקסט לפוסט:
 מי אכל לכם פעם את הכריך ונשבע שזה לא הוא? תייגו את החשוד 🐊
 

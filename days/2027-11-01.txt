@@ -1,7 +1,7 @@
 יום שני 1.11.2027
 
 12:30 | חור המנעול
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-01-1230-keyhole-parts.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-01-1230-keyhole-parts.mp4
 טקסט לפוסט:
 כל סיפור אימה מתחיל בזה שמישהו נשלח להביא מגב. ספרו לנו: מה הדבר הכי מפחיד שמצאתם בארון הניקיון? 🪶
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מסע אל הקוטב
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-01-2000-compass-expedition.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-01-2000-compass-expedition.mp4
 טקסט לפוסט:
 שלושה עכברים, מצפן לחוץ אחד וחתול שאסור להעיר. מה המסע הכי ארוך שעשיתם בנעלי בית? 🧭
 

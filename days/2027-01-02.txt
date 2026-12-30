@@ -1,7 +1,7 @@
 יום שבת 2.1.2027
 
 18:30 | לוקחים את העבודה הביתה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-02-1830-work-comes-home.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-02-1830-work-comes-home.mp4
 טקסט לפוסט:
 מי עוד עושה "ביפ" לחלב גם בבית? 🐈
 
@@ -12,7 +12,7 @@
 ----------
 
 21:00 | השעון שלא הולך הביתה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-02-2100-clock-in-pajamas.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-02-2100-clock-in-pajamas.mp4
 טקסט לפוסט:
 "רק עוד שעה", ועוד אחת, ועוד אחת. השעון כבר בפיג'מה 😴
 

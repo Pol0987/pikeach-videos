@@ -1,7 +1,7 @@
 יום שישי 2.7.2027
 
 10:00 | המרדף אחרי הכיסא
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-02-1000-nature-of-chair.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-02-1000-nature-of-chair.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד תופס את הכיסא היחיד 🪑
 
@@ -13,7 +13,7 @@
 ----------
 
 15:30 | שלושים ואחד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-02-1530-camp-headcount.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-02-1530-camp-headcount.mp4
 טקסט לפוסט:
 מדריכים, כמה פעמים ספרתם היום? ואת עצמכם? 🧢
 

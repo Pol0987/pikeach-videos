@@ -1,7 +1,7 @@
 יום ראשון 21.3.2027
 
 12:30 | האוזן שומעת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-21-1230-pastry-ears.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-21-1230-pastry-ears.mp4
 טקסט לפוסט:
 מי במשמרת שלכם יודע הכול לפני כולם? תייגו, זה יישאר בין האוזניים 🤫
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | התחפושת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-21-2000-the-costume.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-21-2000-the-costume.mp4
 טקסט לפוסט:
 תייגו מישהו שעובד בפורים 🎭
 

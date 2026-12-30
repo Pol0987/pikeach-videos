@@ -1,7 +1,7 @@
 יום שני 13.9.2027
 
 12:30 | השקע המופתע
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-13-1230-shocked-socket.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-13-1230-shocked-socket.mp4
 טקסט לפוסט:
 הוא ראה הכול ולא אמר מילה. שלחו את זה למי שעושה בדיוק את הפרצוף הזה כשהתלוש נכנס 😮
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | בחרו דמות לראשון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-09-13-2000-pick-your-sunday.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-09-13-2000-pick-your-sunday.mp4
 טקסט לפוסט:
 איזו דמות אתם ביום ראשון בבוקר: זו עם הקן על הראש או העציץ? תכתבו לנו, אנחנו לא שופטים 🪴
 

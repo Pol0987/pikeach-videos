@@ -1,7 +1,7 @@
 יום רביעי 30.12.2026
 
 12:30 | הספירה לאחור
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2026-12-30-1230-countdown-to-shift-end.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2026-12-30-1230-countdown-to-shift-end.mp4
 טקסט לפוסט:
 10, 9, 8… הספירה לאחור הכי טובה בשנה היא זו שלפני סיום המשמרת 🎉
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | התלוש שלא נגמר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2026-12-30-2000-endless-payslip.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2026-12-30-2000-endless-payslip.mp4
 טקסט לפוסט:
 התלוש הגיע, ועכשיו צריך להבין אותו 👀
 

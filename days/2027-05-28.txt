@@ -1,7 +1,7 @@
 יום שישי 28.5.2027
 
 10:00 | מי במיקרוגל?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-28-1000-microwave-duel.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-28-1000-microwave-duel.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד צריך "רק עוד דקה" במיקרוגל 🍲
 
@@ -13,7 +13,7 @@
 ----------
 
 15:30 | יום חפיפה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-28-1530-training-day-info.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-28-1530-training-day-info.mp4
 טקסט לפוסט:
 כמה זמן לקח לכם למצוא את השירותים בעבודה הראשונה? 🪿
 

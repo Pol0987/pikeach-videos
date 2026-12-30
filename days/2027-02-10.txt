@@ -1,7 +1,7 @@
 יום רביעי 10.2.2027
 
 12:30 | שיהוק של שף
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-10-1230-hiccup-host.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-10-1230-hiccup-host.mp4
 טקסט לפוסט:
 מה עובד אצלכם נגד שיהוק? ספרו בתגובות, רצוי בלי לובסטר 🦞
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | 30 מעילים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-10-2000-coat-zipper.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-10-2000-coat-zipper.mp4
 טקסט לפוסט:
 רגע לפני שיוצאים לחצר, תמיד יש אחד. תייגו את מי שסוגרים 30 רוכסנים בדקה 🧥
 

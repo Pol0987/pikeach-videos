@@ -1,7 +1,7 @@
 יום חמישי 11.11.2027
 
 12:30 | ארבעה אחדים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-11-1230-four-ones.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-11-1230-four-ones.mp4
 טקסט לפוסט:
 11.11, היום שבו גם הספרות עובדות במשלוחים. תייגו שליח או מחסנאית שהגב שלהם כבר נראה כמו 7 📦
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | השמש יצאה לרגע
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-11-2000-missed-the-sun.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-11-2000-missed-the-sun.mp4
 טקסט לפוסט:
 בחורף השמש עובדת בדיוק באותן שעות כמוכם, ולכן אף פעם לא נפגשים. תייגו את מי שיושב במשרד בלי חלון ☀️
 

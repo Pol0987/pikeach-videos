@@ -1,7 +1,7 @@
 יום שישי 21.5.2027
 
 10:00 | נשאר בורג
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-21-1000-assembly-extra.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-21-1000-assembly-extra.mp4
 טקסט לפוסט:
 מה הדבר הכי מוזר שנשאר לכם ביד אחרי הרכבה? 🔩
 
@@ -13,7 +13,7 @@
 ----------
 
 15:30 | הקונוס
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-21-1530-vet-cone.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-21-1530-vet-cone.mp4
 טקסט לפוסט:
 מי אצלכם במשמרת צריכים קונוס כזה? תייגו 📱
 

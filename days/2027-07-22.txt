@@ -1,7 +1,7 @@
 יום חמישי 22.7.2027
 
 12:30 | תסובבו רגע
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-22-1230-turn-your-phone.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-22-1230-turn-your-phone.mp4
 טקסט לפוסט:
 כמה מכם באמת סובבתם את הטלפון? תהיו כנים 🐈
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | חמניות צופות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-22-2000-sunflowers-watch.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-22-2000-sunflowers-watch.mp4
 טקסט לפוסט:
 כמה אנשים במשמרת שלכם מציצים לכם בטלפון מעל הכתף? תייגו את הקבועים 🌻
 

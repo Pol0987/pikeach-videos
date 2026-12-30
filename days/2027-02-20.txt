@@ -1,7 +1,7 @@
 יום שבת 20.2.2027
 
 18:30 | תטעמי, בישלתי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-20-1830-taste-it.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-20-1830-taste-it.mp4
 טקסט לפוסט:
 עוגת חול, מרק ברווז ופיצה שקופה. והכריך האמיתי? נגמר. 🍔
 תייגו מישהו מהגן שכבר טעם הכול, בכאילו.
@@ -13,7 +13,7 @@
 ----------
 
 21:00 | המחוגים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-20-2100-clock-hands-gossip.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-20-2100-clock-hands-gossip.mp4
 טקסט לפוסט:
 שעה שלמה מחכים בשביל דקה אחת ביחד. תייגו את מי שרואים רק בחילופי משמרת 💛
 

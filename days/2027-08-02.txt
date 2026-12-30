@@ -1,7 +1,7 @@
 יום שני 2.8.2027
 
 12:30 | הירח מסתיר את השמש
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-02-1230-moon-ice-pops.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-02-1230-moon-ice-pops.mp4
 טקסט לפוסט:
 היום הירח באמת נעמד לשמש בדרך. מי שיוצא להציץ: רק עם משקפיים מיוחדים לליקוי, משקפי שמש רגילים לא מספיקים. ומה תבחרו, ארטיק או אבטיח? 🌘
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | עור ברווז אמיתי
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-02-2000-ducks-on-the-arm.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-02-2000-ducks-on-the-arm.mp4
 טקסט לפוסט:
 מי שם את המזגן על 16 ולמה זה תמיד אותו אדם? 🦆 תייגו את מי שמחזיק אצלכם את השלט.
 

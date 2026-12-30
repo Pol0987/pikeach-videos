@@ -1,7 +1,7 @@
 יום רביעי 28.7.2027
 
 12:30 | הרקע חוזר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-28-1230-same-cat-again.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-28-1230-same-cat-again.mp4
 טקסט לפוסט:
 מנורה, שיח, חתול. מנורה, שיח, חתול. כמה פעמים כתבתם "עוד מעט שם" ועדיין הייתם ברחוב הקודם? 🐈
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מילוי לגמל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-28-2000-camel-refill.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-28-2000-camel-refill.mp4
 טקסט לפוסט:
 המקום היחיד שבו כל המדבר יודע הכול על כולם 🐪 מי אצלכם בעבודה תמיד עומד ליד מתקן המים?
 

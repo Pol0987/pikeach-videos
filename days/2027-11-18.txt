@@ -1,7 +1,7 @@
 יום חמישי 18.11.2027
 
 12:30 | הדוד לא מחמם
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-18-1230-uncle-in-the-boiler.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-18-1230-uncle-in-the-boiler.mp4
 טקסט לפוסט:
 הזמנתם טכנאי? תכינו גם מרק ולוח שש בש. תייגו את הדוד שצריך לראות את זה 🍲
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הכיסא של הבגדים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-18-2000-chair-of-clothes.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-18-2000-chair-of-clothes.mp4
 טקסט לפוסט:
 לא מלוכלך מספיק לכביסה, לא נקי מספיק לארון. מה שוכב אצלכם על הכיסא כבר שבוע? 🪑
 

@@ -1,7 +1,7 @@
 יום שני 1.2.2027
 
 12:30 | תקין, תקין, ברווז
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-01-1230-duck-ok.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-01-1230-duck-ok.mp4
 טקסט לפוסט:
 מה הדבר הכי מוזר שעבר אצלכם במשמרת, ואף אחד לא עצר? תייגו את מי שהיה חותם גם על הר הגעש 🦆
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | על המקרר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-01-2000-report-on-fridge.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-01-2000-report-on-fridge.mp4
 טקסט לפוסט:
 גיל 5 זה ציור, גיל 30 זה דוח שעות. תייגו חברים שעדיין מראים לאמא הכול 🧲
 

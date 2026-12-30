@@ -1,7 +1,7 @@
 יום שבת 10.4.2027
 
 20:30 | חריף, רגיל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-10-2030-spice-level.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-10-2030-spice-level.mp4
 טקסט לפוסט:
 תייגו את מי שתמיד אומר "זה כלום" שנייה לפני שמבקש מים 🌶️
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | העובד החדש
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-10-2200-robot-colleague.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-10-2200-robot-colleague.mp4
 טקסט לפוסט:
 תייגו את מי שאומר "עוד חמש דקות" ונשאר בכיסא רבע שעה ☕
 

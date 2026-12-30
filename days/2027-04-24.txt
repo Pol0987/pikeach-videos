@@ -1,7 +1,7 @@
 יום שבת 24.4.2027
 
 20:30 | הכיסא שמסגיר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-24-2030-chair-squeak.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-24-2030-chair-squeak.mp4
 טקסט לפוסט:
 הכיסא יודע הכול, ולא מתבייש לספר. תייגו את מי שכל תזוזה שלו נשמעת עד המטבח 🪑
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | איפה השן?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-24-2200-lost-tooth.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-24-2200-lost-tooth.mp4
 טקסט לפוסט:
 כל בית הספר חיפש, ואב הבית רק רצה לאכול בשקט. איפה אתם מצאתם פעם משהו שאבד? 🦷
 

@@ -1,7 +1,7 @@
 יום שני 16.8.2027
 
 12:30 | הכיסא שמזמין לקוחות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-16-1230-chair-on-a-pulley.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-16-1230-chair-on-a-pulley.mp4
 טקסט לפוסט:
 בדקנו: בכל חנות יש כיסא כזה, רק את החבלים לא רואים. מה השיטה שלכם לשבת בלי שהדלת תיפתח? ☕
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | טיפה מהקומה השמינית
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-16-2000-falling-ac-drop.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-16-2000-falling-ac-drop.mp4
 טקסט לפוסט:
 הספא הכי טוב ברחוב, בלי תור מראש ובלי חלוק. סמנו מישהו שעובד בחוץ באוגוסט וחולם על טיפה בול בצוואר 💧
 

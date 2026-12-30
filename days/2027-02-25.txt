@@ -1,7 +1,7 @@
 יום חמישי 25.2.2027
 
 12:30 | אבדות ומציאות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-25-1230-lost-found-box.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-25-1230-lost-found-box.mp4
 טקסט לפוסט:
 תייגו את מי שהיו מחכים על המדף ובטוחים שכבר באים לקחת אותם ☕
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | יום גשם, אין לקוחות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-25-2000-rain-dance-day.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-25-2000-rain-dance-day.mp4
 טקסט לפוסט:
 מי אצלכם בעבודה מקבל את תפקיד הסמרטוט? תייגו 🌧️
 

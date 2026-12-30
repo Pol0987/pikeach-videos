@@ -1,7 +1,7 @@
 יום ראשון 7.3.2027
 
 12:30 | מנגינת מעלית
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-07-1230-elevator-music.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-07-1230-elevator-music.mp4
 טקסט לפוסט:
 יש מנגינה שנתקעה לכם מהעבודה? תייגו מישהו שאתם רוצים להדביק 🎵
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | יש כרטיס מועדון?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-07-2000-loyalty-card.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-07-2000-loyalty-card.mp4
 טקסט לפוסט:
 כמה כרטיסים יש לכם בארנק, ובכמה מהם באמת השתמשתם? תייגו מישהו שעובד בקופה ושואל את זה מאה פעם ביום 💳
 

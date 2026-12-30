@@ -1,7 +1,7 @@
 יום חמישי 15.4.2027
 
 12:30 | ציור על הקפה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-15-1230-latte-portrait.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-15-1230-latte-portrait.mp4
 טקסט לפוסט:
 מה הדבר הכי מוזר שביקשו מכם לצייר על הקפה? תייגו בריסטה שהיה מנסה 😅
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | מה יש במזוודה?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-15-2000-bellhop-case.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-15-2000-bellhop-case.mp4
 טקסט לפוסט:
 "שמתי לך קצת אוכל", והקופסה שוקלת כמו כוכב לכת. מה הדבר הכי כבד שסחבתם במשמרת?
 

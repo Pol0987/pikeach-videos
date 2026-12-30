@@ -1,7 +1,7 @@
 יום שלישי 22.6.2027
 
 12:30 | הפסקה בארגז
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-22-1230-van-living-room.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-22-1230-van-living-room.mp4
 טקסט לפוסט:
 דירה עם נוף מתחלף, וחניה תמיד יש. תייגו שליח או שליחה שכבר גרים באוטו 🚚
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | רגע למקרר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-22-2000-quick-to-the-fridge.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-22-2000-quick-to-the-fridge.mp4
 טקסט לפוסט:
 הלכתם לרגע להביא משהו מחדר הקירור, ופתאום עבר חצי משמרת. תייגו את מי שתמיד מתנדב להביא שמנת 🥶
 

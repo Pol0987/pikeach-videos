@@ -1,7 +1,7 @@
 יום שבת 28.8.2027
 
 20:30 | הקרן שלא הולכת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-28-2030-sunbeam-cat.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-28-2030-sunbeam-cat.mp4
 טקסט לפוסט:
 כל מי שעובד בלילה מכיר אותה. חור אחד בתריס, והיא תמיד מוצאת בדיוק את העפעף. איך אתם מחשיכים את החדר? ספרו בתגובות ☀️
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | מעבדת חלומות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-28-2200-dream-lab.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-28-2200-dream-lab.mp4
 טקסט לפוסט:
 ישנתם אחרי לילה, והמוח המשיך לעבוד בלי לשאול? כתבו לנו את החלום הכי מוזר שהגיע אחרי משמרת, עדיף עם גמל 🐪
 

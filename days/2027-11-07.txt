@@ -1,7 +1,7 @@
 יום ראשון 7.11.2027
 
 12:30 | חורים במשקל
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-07-1230-holes-by-weight.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-07-1230-holes-by-weight.mp4
 טקסט לפוסט:
 אחד לבייגל, שלושה לחליל, חופן לגבינה, וכל השאר נפלו לנו על הירח. למה אתם הייתם צריכים חור טוב? 🧀
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | נפילה בכל הערוצים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-11-07-2000-one-trip-all-channels.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-11-07-2000-one-trip-all-channels.mp4
 טקסט לפוסט:
 מה הדבר הכי גדול שהפלתם במשמרת, ומי ראה את זה בשידור חי? ☕
 

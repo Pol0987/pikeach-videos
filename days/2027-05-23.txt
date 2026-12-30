@@ -1,7 +1,7 @@
 יום ראשון 23.5.2027
 
 12:30 | חניה!
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-23-1230-parking-spot.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-23-1230-parking-spot.mp4
 טקסט לפוסט:
 החתול שמר את המקום מאתמול. תייגו את מי שכבר עשה שלושה סיבובים סביב הבניין 🚐
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הילדים והמשטח
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-23-2000-wood-pallets.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-23-2000-wood-pallets.mp4
 טקסט לפוסט:
 לקראת ל״ג בעומר, כל מחסן מכיר את השיח הזה. תייגו את המחסנאי או המחסנאית עם הלב הכי גדול 🌳
 

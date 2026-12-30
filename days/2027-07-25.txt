@@ -1,7 +1,7 @@
 יום ראשון 25.7.2027
 
 12:30 | מי כיבה את האור?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-25-1230-eyes-in-the-dark.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-25-1230-eyes-in-the-dark.mp4
 טקסט לפוסט:
 ספרנו שוב, והדובים טוענים שהם לא זזו מהמדף. מי בצוות שלכם הכי מפחד מהפסקת חשמל? 🧸
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | עכשיו רואים?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-25-2000-coat-stand-optician.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-25-2000-coat-stand-optician.mp4
 טקסט לפוסט:
 גם אתם ניהלתם פעם שיחה שלמה עם מישהו שהתברר כמשהו? ספרו לנו על מי מדובר 👓
 

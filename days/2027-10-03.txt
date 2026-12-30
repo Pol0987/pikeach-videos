@@ -1,7 +1,7 @@
 יום ראשון 3.10.2027
 
 20:30 | הבניין של החודש
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-03-2030-month-as-a-building.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-03-2030-month-as-a-building.mp4
 טקסט לפוסט:
 שלושים ימים, שלושים חלונות, ותמיד יש תריס אחד שאף אחד לא יודע מה היה מאחוריו. איזה יום נמחק לכם החודש? 🪟
 
@@ -12,7 +12,7 @@
 ----------
 
 22:00 | מישהו צלצל בדלת
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-10-03-2200-snail-doorbell.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-10-03-2200-snail-doorbell.mp4
 טקסט לפוסט:
 כשהבית שלכם נמצא על הגב, גם לפתוח לשליח זה ריצת אמוק. מי מכם גר הכי רחוק מהדלת של עצמו? 🐌
 

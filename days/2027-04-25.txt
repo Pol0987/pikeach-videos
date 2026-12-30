@@ -1,7 +1,7 @@
 יום ראשון 25.4.2027
 
 12:30 | הרמזור האדום
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-25-1230-traffic-light-friend.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-25-1230-traffic-light-friend.mp4
 טקסט לפוסט:
 יש רמזור אחד שתמיד אדום בדיוק כשאתם מגיעים. כתבו לנו איפה שלכם 🚦
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | כריך במצה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-25-2000-matza-sandwich.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-25-2000-matza-sandwich.mp4
 טקסט לפוסט:
 ומי מנקה את החדר? תייגו את מי שאוכלים מצה מעל המקלדת 🫓
 

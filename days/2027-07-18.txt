@@ -1,7 +1,7 @@
 יום ראשון 18.7.2027
 
 12:30 | מי עושה את הים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-18-1230-crab-in-the-shell.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-18-1230-crab-in-the-shell.mp4
 טקסט לפוסט:
 למי אתם מספרים בסוף היום שהראש שלכם עדיין מרעיש מהעבודה? שלחו לו את הסרטן 🐚
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | מתקפלים כל היום
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-18-2000-origami-all-day.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-18-2000-origami-all-day.mp4
 טקסט לפוסט:
 מה הצורה המוזרה ביותר שהתקפלתם אליה השבוע בעבודה? שולחן עם חתול כבר תפסנו 🐈
 

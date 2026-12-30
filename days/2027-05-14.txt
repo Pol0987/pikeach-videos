@@ -1,7 +1,7 @@
 יום שישי 14.5.2027
 
 10:00 | סוללה 3%
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-14-1000-coffee-meter.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-14-1000-coffee-meter.mp4
 טקסט לפוסט:
 כמה אחוזים נשארו לכם בסוף המשמרת? תייגו מישהו שמטעין אתכם במילה טובה 🔋
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | המזוודה השחורה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-05-14-1530-airport-carousel.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-05-14-1530-airport-carousel.mp4
 טקסט לפוסט:
 סרט אדום, מדבקה, כובע, ועדיין אף אחד לא בטוח. תייגו את מי שכבר הלך הביתה עם מזוודה של מישהו אחר 🧳
 

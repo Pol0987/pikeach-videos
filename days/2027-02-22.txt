@@ -1,7 +1,7 @@
 יום שני 22.2.2027
 
 12:30 | ממחטה בכביסה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-22-1230-tissue-in-the-wash.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-22-1230-tissue-in-the-wash.mp4
 טקסט לפוסט:
 ממחטה אחת, ארבעים חולצות שחורות, ועדיין יש פירורים בגרביים. תייגו את מי ששכח לרוקן כיסים 🧺
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הר הכלים
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-22-2000-dish-mountain.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-22-2000-dish-mountain.mp4
 טקסט לפוסט:
 טיפסתם, שפשפתם, תקעתם דגל. ואז נפתחת הדלת. תייגו את מי שתמיד אומר "עוד כמה" ונעלם 🏔️
 

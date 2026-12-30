@@ -1,7 +1,7 @@
 יום שלישי 13.7.2027
 
 12:30 | תולשים עד החופש
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-13-1230-calendar-ripper.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-13-1230-calendar-ripper.mp4
 טקסט לפוסט:
 כבר עם שנורקל, ועוד לא אוגוסט. כמה דפים נשארו אצלכם עד החופש?
 
@@ -13,7 +13,7 @@
 ----------
 
 20:00 | לילה טוב, שמש
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-07-13-2000-putting-the-sun-to-bed.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-07-13-2000-putting-the-sun-to-bed.mp4
 טקסט לפוסט:
 כוס מים, עוד סיפור, עוד חיבוק. ומי נרדם ראשון? תייגו הורה שקם מחר למשמרת בוקר 😴
 

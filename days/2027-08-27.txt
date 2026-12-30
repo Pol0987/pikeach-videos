@@ -1,7 +1,7 @@
 יום שישי 27.8.2027
 
 10:00 | שמונה נחה רגע
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-27-1000-eight-lies-down.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-27-1000-eight-lies-down.mp4
 טקסט לפוסט:
 ביקשנו רק רגע אחד על הצד, ופתאום המשמרת לא נגמרת. תייגו מישהו שהשמונה שעות האחרונות שלו הרגישו בדיוק ככה.
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | חדר בקנה מידה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-27-1530-blueprint-numbers.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-27-1530-blueprint-numbers.mp4
 טקסט לפוסט:
 מי שמחזיק את העיפרון קובע כמה רחוק הכיסא. איזה מספר הייתם מוחקים מחדר ההפסקה שלכם? ✏️
 

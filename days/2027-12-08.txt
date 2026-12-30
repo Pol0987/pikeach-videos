@@ -1,7 +1,7 @@
 יום רביעי 8.12.2027
 
 12:30 | הרובוט מאמץ טוסטר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-08-1230-robot-and-toaster.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-08-1230-robot-and-toaster.mp4
 טקסט לפוסט:
 הם גדלים כל כך מהר. אתמול טוסט ראשון, היום כבר מקרר עם שתי דלתות. שלחו להורים שעדיין שומרים את הציור הראשון על הקיר 🍞
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | דלת בשלולית
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-12-08-2000-puddle-door.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-12-08-2000-puddle-door.mp4
 טקסט לפוסט:
 הדרך הכי מהירה בעיר, כל עוד לא יוצאת השמש. לאיזו שלולית הייתם קופצים עכשיו, ולאן הייתם רוצים לצאת? 🌧️
 

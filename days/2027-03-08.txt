@@ -1,7 +1,7 @@
 יום שני 8.3.2027
 
 12:30 | כפולה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-08-1230-double-shift-toast.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-08-1230-double-shift-toast.mp4
 טקסט לפוסט:
 תייגו מישהו שכבר מחכה לעצמו בתחנה של מחר בבוקר ☕
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | ולמי באתם?
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-03-08-2000-id-check.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-03-08-2000-id-check.mp4
 טקסט לפוסט:
 תייגו שומר או שומרת שיבקשו תעודה גם מהעוגה 🎂
 

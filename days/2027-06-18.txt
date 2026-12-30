@@ -1,7 +1,7 @@
 יום שישי 18.6.2027
 
 10:00 | רק שמאליות
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-18-1000-glove-left.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-18-1000-glove-left.mp4
 טקסט לפוסט:
 תודו: כמה זמן לקח לכם להבין שאפשר להפוך? 🧤
 
@@ -12,7 +12,7 @@
 ----------
 
 15:30 | שעה פנויה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-06-18-1530-envelope-of-time.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-06-18-1530-envelope-of-time.mp4
 טקסט לפוסט:
 קיבלתם שעה פנויה במתנה: לישון, ים או גלידה? 🎁
 

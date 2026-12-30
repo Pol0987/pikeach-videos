@@ -1,7 +1,7 @@
 יום ראשון 28.2.2027
 
 12:30 | יום ראשון, 06:00
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-28-1230-sunday-gravity.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-28-1230-sunday-gravity.mp4
 טקסט לפוסט:
 ניסוי פשוט: תרימו את הקפה ביום ראשון, ואז שוב בחמישי. תייגו את מי שעובד גם בשישי 🎈
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | הנהג של 4 בבוקר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-02-28-2000-garbage-dawn.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-02-28-2000-garbage-dawn.mp4
 טקסט לפוסט:
 תייגו מישהו שמתחיל לעבוד כשהרחוב עוד ישן 🌙
 

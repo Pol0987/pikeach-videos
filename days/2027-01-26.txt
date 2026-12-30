@@ -1,7 +1,7 @@
 יום שלישי 26.1.2027
 
 12:30 | העט שנדד
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-26-1230-wandering-pen.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-26-1230-wandering-pen.mp4
 טקסט לפוסט:
 תייגו את מי שלקח לכם את העט "רק לרגע" ומאז לא נראה 🖊️
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | לילה רגיל בתחנה
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-01-26-2000-ufo-station.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-01-26-2000-ufo-station.mp4
 טקסט לפוסט:
 מה הדבר הכי מוזר שקרה לכם במשמרת לילה? ספרו בתגובות 🪐
 

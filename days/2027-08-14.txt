@@ -1,7 +1,7 @@
 יום שבת 14.8.2027
 
 20:30 | דירה על גלגל ענק
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-14-2030-ferris-wheel-flat.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-14-2030-ferris-wheel-flat.mp4
 טקסט לפוסט:
 הכול מתוזמן עד השנייה, עד שמגיעים למכנסיים 🎡 מה הדבר שתמיד מעכב אתכם רגע לפני העבודה?
 
@@ -13,7 +13,7 @@
 ----------
 
 22:00 | הדומינו עוצר
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-08-14-2200-domino-break.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-08-14-2200-domino-break.mp4
 טקסט לפוסט:
 כשכל השורה מחכה ואתם באמצע הביס השני. ומה אצלכם בכריך של 12:00? 🥪
 

@@ -1,7 +1,7 @@
 יום שני 5.4.2027
 
 12:30 | כלב מבלון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-05-1230-balloon-animal.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-05-1230-balloon-animal.mp4
 טקסט לפוסט:
 היינו צריכים עוד משמרת אחת כדי לקפל גם את המושג שקט. מה הכי מוזר שביקשו מכם לקפל, להכין או לתקן באמצע משמרת? 🎈
 
@@ -12,7 +12,7 @@
 ----------
 
 20:00 | המדף העליון
-סרטון: https://github.com/Pol0987/pikeach-videos/releases/download/videos/2027-04-05-2000-top-shelf.mp4
+סרטון: https://raw.githubusercontent.com/Pol0987/pikeach-videos/main/videos/2027-04-05-2000-top-shelf.mp4
 טקסט לפוסט:
 הקפה עדיין שם, אם מישהו גבוה עובר בסביבה. תייגו את מי שתמיד מבקשים ממנו להוריד משהו מלמעלה 🦒
 
